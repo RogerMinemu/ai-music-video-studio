@@ -2,9 +2,9 @@
 
 **Turn a song into an animated music video on your own GPU.** Bring a song, its lyrics and a few character images. The studio listens to the music, helps you plan the shots, draws and animates each one, and cuts everything back to the original track.
 
-[![Clips from the example film: Minemi singing in the snow, a boy with his phone in bed, two boys slow dancing](docs/media/demo.gif)](https://github.com/RogerMinemu/ai-music-video-studio/releases/tag/film-v1)
+[![Clips from the example film: Minemi singing in the snow, a boy with his phone in bed, two boys slow dancing](docs/media/demo.gif)](https://youtu.be/LfdjOgIABbM)
 
-**[▶ Watch the full film with sound (3:32)](https://github.com/RogerMinemu/ai-music-video-studio/releases/tag/film-v1)** · AI-generated video, powered by MiniMax H3. Song made with Suno.
+**[▶ Watch the full film with sound (3:32)](https://youtu.be/LfdjOgIABbM)** · [Download it](https://github.com/RogerMinemu/ai-music-video-studio/releases/tag/film-v1) · AI-generated video, powered by MiniMax H3. Song made with Suno.
 
 ![Nine start images from the example film: Minemi singing in the snow, a lantern forest, a DJ at his turntable and two boys slow dancing](docs/media/keyframes.jpg)
 
