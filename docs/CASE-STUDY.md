@@ -3,6 +3,8 @@
 *A Special Request* is a Spanish-language Christmas ballad made with Suno, sung mostly by Minemi, an AI VTuber. The film is 3:32 long: 57 shots, 12 locations,
 19 of them with lip-sync.
 
+**[Watch the film](https://github.com/RogerMinemu/ai-music-video-studio/releases/tag/film-v1)**
+
 **The story.** Hugo likes Dani, the DJ with the boots, and nobody can know. At home they don't talk about it, and in his phone Dani is saved as "Daniela".
 Minemi asks Santa for one thing on his behalf: that Dani plays a slow song and dances it with him. If anyone asks who requested it, "it's for a friend".
 Near the end we learn who has been writing the letter all along.
@@ -22,7 +24,7 @@ drives her mouth with the same line from the first chorus, while you hear the re
 ## Rebuild it
 
 The project folder has the song, lyrics, character and location references, the music analysis and the full storyboard with every prompt and seed. It does not include the
-vocal stem, rendered clips or final film: those are what you generate. All 57 scenes render with H3, so [check the license](LICENSING.md) first.
+vocal stem or the rendered clips: those are what you generate. All 57 scenes render with H3, so [check the license](LICENSING.md) first.
 
 ```bash
 S=.venv/Scripts/studio; P=una-peticion-especial

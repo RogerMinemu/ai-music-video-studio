@@ -2,6 +2,10 @@
 
 **Turn a song into an animated music video on your own GPU.** Bring a song, its lyrics and a few character images. The studio listens to the music, helps you plan the shots, draws and animates each one, and cuts everything back to the original track.
 
+[![Clips from the example film: Minemi singing in the snow, a boy with his phone in bed, two boys slow dancing](docs/media/demo.gif)](https://github.com/RogerMinemu/ai-music-video-studio/releases/tag/film-v1)
+
+**[▶ Watch the full film with sound (3:32)](https://github.com/RogerMinemu/ai-music-video-studio/releases/tag/film-v1)** · AI-generated video, powered by MiniMax H3. Song made with Suno.
+
 ![Nine start images from the example film: Minemi singing in the snow, a lantern forest, a DJ at his turntable and two boys slow dancing](docs/media/keyframes.jpg)
 
 *Start images from the example, **Una petición especial** (A Special Request): 3:32, 57 shots, made on one RTX 5080 with 16 GB of VRAM. Its full storyboard, prompts, seeds and references are [in this repo](docs/CASE-STUDY.md).*
