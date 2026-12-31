@@ -1,0 +1,93 @@
+{
+  "title": "Song title",
+  "song_duration": 12.0,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "s001",
+      "start": 0.0,
+      "end": 4.0,
+      "section": "intro_1",
+      "lyric": "",
+      "purpose": "establish the world and the character's loneliness",
+      "location": "rooftop",
+      "shot": "wide establishing",
+      "camera": "slow dolly-in",
+      "description": "Rooftop at dusk, the girl seen small against the city",
+      "method": "i2v",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Cinematic 16:9 wide shot of the girl from image 1 (same character: <identity anchors>) standing on a rooftop at dusk ... Anime style, soft cel shading, consistent character design.",
+        "refs": [
+          "input/character/front-neutral.png",
+          "input/character/neutral-close-up.png"
+        ],
+        "seed": 1001,
+        "profile": "production"
+      },
+      "video_prompt": "Anime style. <what moves, how the camera moves>. Soft cel shading, consistent character design.",
+      "seed": 1001,
+      "takes": 2,
+      "transition": "cut",
+      "grade": {
+        "eq": "contrast=1.03:saturation=1.05"
+      },
+      "upscale": true,
+      "interpolate": true
+    },
+    {
+      "id": "s002",
+      "start": 4.0,
+      "end": 8.0,
+      "section": "verse_1",
+      "lyric": "first sung line",
+      "purpose": "she turns to the city: decision moment",
+      "location": "rooftop",
+      "continuity": "continue",
+      "shot": "medium -> wide",
+      "camera": "pull back",
+      "method": "flf2v",
+      "profile": "production",
+      "keyframe": {},
+      "end_keyframe": {
+        "prompt": "Same scene as image 1; the same girl now seen from behind (as in image 2) looking at the city lights. Wide shot. Anime style, soft cel shading.",
+        "refs": [
+          "keyframes/s001/s001_keyframe_production.png",
+          "input/character/back.png"
+        ],
+        "seed": 1002
+      },
+      "video_prompt": "Anime style. The girl slowly turns around to face the city as the camera pulls back.",
+      "seed": 1002,
+      "transition": "xfade",
+      "transition_s": 0.4
+    },
+    {
+      "id": "s003",
+      "start": 8.0,
+      "end": 12.0,
+      "section": "chorus_1",
+      "lyric": "chorus line",
+      "purpose": "vocal performance, emotional peak",
+      "location": "stage",
+      "shot": "close-up",
+      "camera": "static, very slow push-in",
+      "method": "lipsync",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Cinematic 16:9 close-up of the girl from image 1 and image 2 singing into a vintage microphone ...",
+        "refs": [
+          "input/character/front-neutral.png",
+          "input/character/neutral-close-up.png"
+        ],
+        "seed": 1003
+      },
+      "video_prompt": "The girl sings with emotion into the microphone, subtle head motion, natural blinking.",
+      "seed": 1003,
+      "upscale": true,
+      "interpolate": false
+    }
+  ]
+}

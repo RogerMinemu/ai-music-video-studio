@@ -1,0 +1,33 @@
+# AI Music Studio — global configuration. Paths are relative to the repository root.
+paths:
+  models: models                  # shared model store (ComfyUI reads it via extra_model_paths.yaml)
+  projects: projects
+  logs: logs
+  benchmarks: benchmarks
+  workflows: workflows/comfy      # versioned API-format workflow templates
+  templates: templates
+
+comfy:
+  host: 127.0.0.1
+  port: 8188
+  root: backends/ComfyUI
+  python: backends/ComfyUI/.venv/Scripts/python.exe
+  # Keep flags minimal: ComfyUI v0.47 README warns most "performance" flags hurt.
+  # Every flag here must be justified by a benchmark in benchmarks/REPORT.md.
+  extra_args: []
+  startup_timeout_s: 240
+  job_timeout_s: 7200             # 2 h hard cap per graph (CINEMATIC 1080p can be long)
+
+jobs:
+  max_attempts: 3                 # generic transient failures
+  oom_max_attempts: 2             # extra attempts after CUDA OOM, each with a lighter fallback
+
+video:
+  # MiniMax H3 is the model the example video was made with. Its community license EXCLUDES the EU, the UK,
+  # South Korea and the USA (weights AND outputs) unless MiniMax grants you a license. Read docs/LICENSING.md, then
+  # set allow_restricted_models: true only if you may use it. Otherwise use default_engine: wan.
+  default_engine: h3
+  allow_restricted_models: false
+
+ffmpeg: ffmpeg
+ffprobe: ffprobe

@@ -1,0 +1,1824 @@
+{
+  "title": "Una petición especial (A Special Request)",
+  "song_duration": 212.0,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "a01",
+      "start": 0,
+      "end": 3.68,
+      "section": "intro",
+      "lyric": "(two music-box notes)",
+      "purpose": "establish: a snowy night, Minemi's window",
+      "location": "minemi_building",
+      "shot": "wide establishing",
+      "camera": "slow push-in towards the lit window",
+      "description": "(no characters)",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Cinematic 16:9 establishing shot at night: a snowy Spanish apartment street, strings of Christmas lights across the street, snow falling softly, one upper-floor window glowing warm gold with fairy lights and a small Christmas tree visible behind the curtain. No people. Deep blue night, amber accents. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [],
+        "seed": 5010
+      },
+      "video_prompt": "Anime style, soft cel shading. Snow falls softly, the string lights sway slightly, the camera pushes slowly in towards the warm lit window on the upper floor.",
+      "seed": 5010,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut"
+    },
+    {
+      "id": "a02",
+      "start": 3.68,
+      "end": 7.32,
+      "section": "intro",
+      "lyric": "Querido Santa Claus, soy Minemi, otra vez.",
+      "purpose": "Minemi speaks to Santa (spoken line)",
+      "location": "minemi_room",
+      "shot": "medium close-up",
+      "camera": "static, very slow push-in",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the same cozy Christmas bedroom as image 1 (fairy lights, tree, window with snow). Medium close-up from the chest up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) at her desk, a pen in one hand and a sheet of paper in front of her, speaking warmly to the camera with a gentle smile. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/minemi_christmas_room.png",
+          "input/character/neutral-close-up.png"
+        ],
+        "seed": 5020
+      },
+      "video_prompt": "Anime style, soft cel shading. The pink-haired girl speaks softly to the camera with natural lip movement and a warm smile, pen in hand, fairy lights twinkling. Static camera with a barely visible push-in.",
+      "seed": 5020,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "singer": "minemi"
+    },
+    {
+      "id": "a03",
+      "start": 7.32,
+      "end": 11.28,
+      "section": "intro",
+      "lyric": "Este año no pido nada.",
+      "purpose": "insert: the letter begins",
+      "location": "minemi_room",
+      "shot": "insert / over-the-shoulder, hands",
+      "camera": "very slow push-in",
+      "description": "Minemi (hand only)",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "New viewpoint first: macro insert at desk level, the camera low and close to the desk surface. Image 1 is the glove and sleeve design reference only; image 2 is the room and staging reference only (Christmas tree with fairy lights and the snowy window softly blurred in the background, exactly as in image 2). Only her RIGHT black-gloved hand with a gold lace cuff enters the frame from the upper right, holding a pen and writing handwriting-like lines on a sheet of paper on the wooden desk; her left hand is out of frame, no second hand anywhere. Only that one hand, the pen and the paper are in frame, plus a hint of her black puffy sleeve; NO face, NO head, NO hair. Warm fairy-light glow from the left as key light. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/front-neutral.png",
+          "keyframes/a02/a02_keyframe_production.png"
+        ],
+        "seed": 5123
+      },
+      "video_prompt": "Anime style, soft cel shading. The gloved hand writes slowly, the pen pauses once and then continues. Fairy lights twinkle softly in the blurred background. Everything else stays still. One small gesture only, everything else stays still. Very slow push-in over the whole shot. The shot ends on a held image.",
+      "seed": 5123,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none"
+    },
+    {
+      "id": "a04",
+      "start": 11.28,
+      "end": 14.6,
+      "section": "intro",
+      "lyric": "Bueno… para mí no.",
+      "purpose": "the wink: she is asking for someone else; the phone lights up",
+      "location": "minemi_room",
+      "shot": "medium close-up",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same camera angle, same room and same seated pose as image 1 (do not change furniture, tree, window or bed); image 2 is her face reference and image 3 her full-body proportions sheet. She sits at the desk facing the camera exactly as in image 1. Medium close-up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) looking up from her letter straight at the camera with a knowing half-smile, shoulders relaxed; on the desk to her right a phone lies face-down and its edge glows. Warm fairy-light glow from the left as key light, cool blue night light from the window on the right. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: warm fairy-light glow from the left as key, cool blue night light through the window on the right as fill. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition.",
+        "refs": [
+          "keyframes/a02/a02_keyframe_production.png",
+          "input/character/neutral-close-up.png",
+          "input/character/front-neutral.png"
+        ],
+        "seed": 5047
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings the line with clear, natural lip movement in sync with the voice, a knowing teasing half-smile, then her gaze slides to the glowing phone on the desk and the smile stays. The camera does not move.",
+      "seed": 5047,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "singer": "minemi",
+      "continuity": "none"
+    },
+    {
+      "id": "a05",
+      "start": 14.6,
+      "end": 18.7,
+      "section": "verse_1",
+      "lyric": "Hugo, de Minemu, me escribe metido en el guardarropa.",
+      "purpose": "Hugo, hiding, writes to Minemi",
+      "location": "cloakroom",
+      "shot": "medium",
+      "camera": "slow push-in",
+      "description": "Hugo",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night party. A cramped school-hall cloakroom full of hanging coats; Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) crouches among the coats typing on his phone held in his own hands (small phone, normal size; NO foreground hands, NO foreground phone, no point-of-view objects), blushing and glancing at a slit of colourful party light coming through the door. He is alone. Eyes open, green. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing.",
+        "refs": [
+          "input/references/hugo_fullbody_v2.png"
+        ],
+        "seed": 5051
+      },
+      "video_prompt": "Anime style, soft cel shading. The shy boy hides among the coats typing nervously on his phone, glancing toward the strip of party light at the door. Slow push-in. Lips stay closed the whole time: nobody speaks or sings.",
+      "seed": 5050,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut"
+    },
+    {
+      "id": "a06",
+      "start": 18.7,
+      "end": 23.18,
+      "section": "verse_1",
+      "lyric": "Quiere un chico por Navidad:",
+      "purpose": "Minemi sings what Hugo wants",
+      "location": "minemi_room",
+      "shot": "medium close-up",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same camera angle, same room and same seated pose as image 1 (do not change furniture, tree, window or bed); image 2 is her face reference and image 3 her full-body proportions sheet. She sits at the desk facing the camera. Medium close-up from the chest up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) holding her phone in both hands in front of her chest (we see the BACK of the phone), eyes lifted from the screen to the camera, tender amused expression, phone glow on her chin. Warm fairy-light glow from the left as key light. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: warm amber key light from the hanging string lights above, soft coloured stage glow as fill. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition.",
+        "refs": [
+          "keyframes/a02/a02_keyframe_production.png",
+          "input/character/neutral-close-up.png",
+          "input/character/front-neutral.png"
+        ],
+        "seed": 5067
+      },
+      "video_prompt": "Anime style, soft cel shading. For the first moments she reads the phone with a small smile, then she looks up to the camera and sings the line with clear, natural lip movement in sync with the voice, tender and amused. The camera does not move.",
+      "seed": 5067,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "singer": "minemi",
+      "continuity": "none"
+    },
+    {
+      "id": "a07",
+      "start": 23.18,
+      "end": 27.2,
+      "section": "verse_1",
+      "lyric": "el DJ de las botas.",
+      "purpose": "insert of the boots: recurring motif",
+      "location": "community_hall",
+      "shot": "low insert, boots",
+      "camera": "locked",
+      "description": "Dani (boots only)",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Low-angle close shot at floor level in a community hall at night: only the lower legs, from the knee down, of a standing person in black trousers and shiny black leather lace-up boots, planted on a wooden floor beside the leg of a DJ table with a red cloth. No head or upper body in frame. Background softly blurred into coloured party-light bokeh and a disco-ball glow. Foreground boots sharp. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing.",
+        "refs": [
+          "input/references/dani_fullbody.png"
+        ],
+        "seed": 5073
+      },
+      "video_prompt": "Anime style, soft cel shading. The boots stand still; one heel lifts slightly and settles again, the disco-ball light slides across the shiny leather. Everything else stays still. The camera does not move. Ends on the boots planted. Lips stay closed the whole time: nobody speaks or sings.",
+      "seed": 5070,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": false
+    },
+    {
+      "id": "a08",
+      "start": 27.2,
+      "end": 29.86,
+      "section": "verse_1",
+      "lyric": "Tiene un lunar junto a la boca.",
+      "purpose": "extreme close-up of the mole",
+      "location": "community_hall",
+      "shot": "extreme close-up, profile",
+      "camera": "locked",
+      "description": "Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "(painted mole on the approved keyframe, no generation) Keep image 1 exactly the same (composition, pose, expression, lighting, background, headphones). Only change his cheek: the small dot under his eye becomes clean smooth skin, and a clearly visible round dark mole sits on his cheek at the height of his mouth, just behind the corner of his mouth (to the right of his mouth in the picture, close to it), like the boy in image 2, about the size of his pupil. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/mole_src/a08_approved_kf_orig.png",
+          "input/references/dani_mole_ref_side.png"
+        ],
+        "seed": 5087,
+        "image": "input/references/mole_src/a08_painted_kf.png"
+      },
+      "video_prompt": "Anime style, soft cel shading. He is almost still. A slow breath, one slow blink, the corner of his mouth lifts very slightly. Coloured bokeh lights twinkle behind. Lips stay closed. Ends with the faint smile held. One small gesture only, everything else stays still. The camera does not move. The shot ends on a held image. His head stays nearly still; the round dark mole stays fixed on his cheek beside the corner of his mouth. A calm closed-mouth smile, lips pressed together the whole shot.",
+      "seed": 5087,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": false,
+      "continuity": "none",
+      "takes": 1
+    },
+    {
+      "id": "a09",
+      "start": 29.86,
+      "end": 33.7,
+      "section": "verse_1",
+      "lyric": "Esta noche lo ha tenido tan cerquita…",
+      "purpose": "Hugo and Dani, very close",
+      "location": "community_hall",
+      "shot": "medium two-shot",
+      "camera": "locked",
+      "description": "Hugo, Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same community hall as image 1. Medium two-shot: Dani (DJ from the reference: short black hair with a shaved undercut, a clearly visible round dark mole on his left cheek beside the left corner of his mouth, dark denim jacket over a black tee, silver headphones around his neck, black fingerless leather glove) leans over the DJ table to plug in a cable, only a hand's breadth from Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) who holds a microphone, flustered and blushing with a small closed-mouth shy frown, looking at him. Both eyes open. Party lights, soft background bokeh. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing. Both boys have their lips pressed firmly together, mouths shut. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: warm amber key light from the hanging string lights above, soft coloured stage glow as fill. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition.",
+        "refs": [
+          "input/references/hugo_dani_party.png"
+        ],
+        "seed": 5113
+      },
+      "video_prompt": "Anime style, soft cel shading. The DJ leans in to plug a cable while the shy boy beside him freezes, blushing, very close to him. Lips stay closed the whole time: nobody speaks or sings. Both boys keep their lips sealed shut for the whole shot, no mouth movement at all. One small gesture only, everything else stays still. The camera does not move. The shot ends on a held image.",
+      "seed": 5113,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut"
+    },
+    {
+      "id": "a10",
+      "start": 33.7,
+      "end": 38.6,
+      "section": "verse_1",
+      "lyric": "Le iba a decir «qué guapo eres» / y le ha dicho «¿esto dónde se enchufa?»",
+      "purpose": "male voice = Hugo (lip-sync)",
+      "location": "community_hall",
+      "shot": "medium close-up over-the-shoulder",
+      "camera": "locked",
+      "description": "Hugo",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same community hall party at night, warm string lights, coloured stage glow, soft bokeh guests. ONE boy only: medium close-up from the chest up of Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) in the centre-right third, speaking nervously to someone off-frame to the left, eyes open and green, blushing. In the left foreground edge only a blurred dark denim-jacket shoulder (no face, no head). No second boy, no second microphone. Holding one microphone near his chest. Anime style, soft cel shading, clean line art, consistent character design. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: warm amber key light from the hanging string lights above, soft coloured stage glow as fill. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition.",
+        "refs": [
+          "input/references/hugo_fullbody_v2.png"
+        ],
+        "seed": 5113
+      },
+      "video_prompt": "Anime style, soft cel shading. The shy boy speaks and stumbles over his words with natural lip movement, embarrassed, glancing down then up. The camera does not move.",
+      "seed": 5113,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "singer": "hugo",
+      "continuity": "none"
+    },
+    {
+      "id": "a11",
+      "start": 38.6,
+      "end": 40.18,
+      "section": "verse_1",
+      "lyric": "(reaction)",
+      "purpose": "Dani smiles",
+      "location": "community_hall",
+      "shot": "close-up",
+      "camera": "locked",
+      "description": "Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "(painted mole on the approved keyframe, no generation) Keep image 1 exactly the same (composition, pose, expression, lighting, background, gloved hand). Only add a clearly visible round dark mole on his left cheek just beside the corner of his mouth (to the right of his mouth in the picture), like the boy in image 2, about the size of his pupil; he looks to the right, so the mole sits next to the far corner of his mouth, still clearly visible. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/mole_src/a11_approved_kf.png",
+          "input/references/dani_mole_ref.png"
+        ],
+        "seed": 5110,
+        "image": "input/references/mole_src/a11_painted_kf.png"
+      },
+      "video_prompt": "Anime style, soft cel shading. The DJ slowly turns his eyes toward the camera with a soft, calm closed-mouth smile; his lips stay pressed together the whole shot, he never laughs or opens his mouth. His head stays nearly still; the round dark mole stays fixed on his cheek beside the corner of his mouth. Everything else stays still. The camera does not move. The shot ends on the held closed-mouth smile.",
+      "seed": 5110,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": false,
+      "continuity": "none",
+      "takes": 2
+    },
+    {
+      "id": "c01",
+      "start": 40.18,
+      "end": 43.4,
+      "section": "chorus_1",
+      "lyric": "Una petición especial,",
+      "purpose": "Minemi appears in the snow and sings her wish",
+      "location": "minemi_snow",
+      "shot": "medium close-up",
+      "camera": "very slow push-in",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the small snowy plaza-park from image 3 (snow-dusted wooden bench, a bare tree wrapped in warm string lights, old-fashioned streetlamps with warm pools of light, distant lit windows of her building). A single girl alone in the empty plaza: medium close-up framed from the chest up, her head takes half of the frame height, of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) facing the camera, chin slightly raised, relaxed eyebrows, singing a wish with a hopeful tender smile and a gently open mouth, both gloved hands softly clasped at the bottom edge of the frame, snowflakes caught in her pink hair. Background: the string-lit tree, the streetlamp and the bench, softly blurred; clear crisp night air. Mood: hope. Image 1 and image 2 are her character references; image 3 is the location. Light: blue-violet snowy night, a warm amber streetlamp as the key from one side, warm string lights as a soft accent, cool moonlit fill; soft large snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/neutral-close-up.png",
+          "input/character/three-quarter.png",
+          "input/references/minemi_snow_set.png"
+        ],
+        "seed": 5451
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings the line with clear, natural lip movement in sync with the voice, then closes her lips in a hopeful smile, her gaze lifting from the falling snow to the camera; snowflakes drift around her. Very slow push-in.",
+      "seed": 5420,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false
+    },
+    {
+      "id": "c02",
+      "start": 43.4,
+      "end": 45.68,
+      "section": "chorus_1",
+      "lyric": "ahora que nadie le ve.",
+      "purpose": "Hugo watches Dani in secret",
+      "location": "cloakroom",
+      "shot": "medium close-up through a gap",
+      "camera": "locked",
+      "description": "Hugo",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same cloakroom as before, dim. Close-up of Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) peeking out between two hanging coats, only part of his face visible, a shy soft closed-mouth smile. Soft warm doorway light falls gently on his cheek; his eyes are in clean, even natural light: normal green irises each with one small white highlight, clearly open and calm. Light: cool blue night key from the room with one soft warm accent from the doorway. Foreground: a blurred coat sleeve at the frame edge. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/hugo_fullbody_v2.png"
+        ],
+        "seed": 5191
+      },
+      "video_prompt": "Anime style, soft cel shading. He peeks through the gap between the coats, shyly smiling, then leans back behind the coat. Mouth closed, nobody speaks. Eyes stay in clean natural light. The camera does not move. The shot ends on the coat hiding him.",
+      "seed": 5191,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none"
+    },
+    {
+      "id": "c03",
+      "start": 45.68,
+      "end": 48.82,
+      "section": "chorus_1",
+      "lyric": "Que Dani le ponga una lenta",
+      "purpose": "the needle drops on the vinyl",
+      "location": "community_hall",
+      "shot": "macro insert",
+      "camera": "very slow push-in",
+      "description": "Dani (hand only)",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "(painted mole on the approved keyframe, no generation) Keep image 1 exactly the same (composition, pose, expression, blue lighting, turntable, gloved hand). Only add a clearly visible round dark mole on his left cheek just beside the corner of his mouth (to the right of his mouth in the picture), like the boy in image 2, about the size of his pupil. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/mole_src/c03_approved_kf.png",
+          "input/references/dani_mole_ref_side.png"
+        ],
+        "seed": 5140,
+        "image": "input/references/mole_src/c03_painted_kf.png"
+      },
+      "video_prompt": "Anime style, soft cel shading. The needle lowers onto the record, the vinyl begins to spin slowly, light reflections glide across it. One small gesture only, everything else stays still. Very slow push-in over the whole shot. The shot ends on a held image. His head stays nearly still; the round dark mole stays fixed on his cheek beside the corner of his mouth. A calm closed-mouth smile, lips pressed together the whole shot.",
+      "seed": 5140,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": false,
+      "continuity": "none",
+      "takes": 1
+    },
+    {
+      "id": "c04",
+      "start": 48.82,
+      "end": 52.22,
+      "section": "chorus_1",
+      "lyric": "y le deje bailarla con él.",
+      "purpose": "Minemi sings the wish in the lantern forest",
+      "location": "minemi_forest",
+      "shot": "medium shot, waist up",
+      "camera": "very slow push-in",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the snowy pine-forest clearing beside a small frozen lake from image 3 (snow-covered pines, round warm paper lanterns hanging from the branches, their golden reflections on the ice, a starry sky with a soft aurora). A single girl alone: medium shot from the waist up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) standing on the snowy bank in front of the frozen lake, on the right third, both gloved hands held softly over her heart, singing a tender wish with a dreamy smile, her mouth open on a sung word, her face large and clearly lit. Background: the lake with golden lantern reflections and the pines, softly blurred. Image 1 and image 2 are her character references; image 3 is the location. Light: warm amber paper lanterns as the key from one side, cool blue moonlight fill, a faint green-violet aurora rim on her hair; small soft snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/neutral-close-up.png",
+          "input/character/three-quarter.png",
+          "input/references/minemi_forest_set.png"
+        ],
+        "seed": 5710
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings the line with clear, natural lip movement in sync with the voice, swaying gently from side to side as if slow-dancing, her hands over her heart; the lanterns glow and snow falls softly. Very slow push-in.",
+      "seed": 5710,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false,
+      "takes": 1
+    },
+    {
+      "id": "c05",
+      "start": 52.22,
+      "end": 56.76,
+      "section": "chorus_1",
+      "lyric": "Si pregunta quién la ha pedido,",
+      "purpose": "Dani finds the anonymous note",
+      "location": "community_hall",
+      "shot": "medium",
+      "camera": "locked",
+      "description": "Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "(painted mole on the approved keyframe, no generation) Keep image 1 exactly the same (composition, pose, expression, lighting, empty hall, both gloved hands and the paper note). Only add a clearly visible round dark mole on his left cheek just beside the corner of his mouth (to the right of his mouth in the picture), like the boy in image 2, about the size of his pupil. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/mole_src/c05_approved_kf.png",
+          "input/references/dani_mole_ref.png"
+        ],
+        "seed": 5160,
+        "image": "input/references/mole_src/c05_painted_kf_v2.png"
+      },
+      "video_prompt": "Anime style, soft cel shading. The DJ unfolds the small note, frowns curiously and looks around the empty hall. Nobody else is there. Lips stay closed the whole time: nobody speaks or sings. One small gesture only, everything else stays still. The camera does not move. The shot ends on a held image. His head stays nearly still; the round dark mole stays fixed on his cheek beside the corner of his mouth. His lips stay pressed together the whole shot.",
+      "seed": 5160,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": false,
+      "continuity": "none",
+      "takes": 1
+    },
+    {
+      "id": "c06",
+      "start": 56.76,
+      "end": 61.54,
+      "section": "chorus_1",
+      "lyric": "tú dile bajito / que es pa' un amigo.",
+      "purpose": "the secret, sung softly and mischievously",
+      "location": "minemi_snow",
+      "shot": "close-up",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Keep image 1 exactly the same (composition, pose, expression, lighting, snow, background). Fix only her two black hair clips so they match image 2: an equals-sign '=' clip (two short parallel horizontal bars) on the left side of her fringe in the picture and a separate 'X' clip with a short straight bar under it on the right side of her fringe; the two clips are clean, flat and do not touch. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/v4_src/c06_kf_v1.png",
+          "input/character/neutral-close-up.png"
+        ],
+        "seed": 5430
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings the line with clear, natural lip movement in sync with the voice, softly and playfully to the camera, a secretive smile; snowflakes drift past. The camera does not move.",
+      "seed": 5430,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false
+    },
+    {
+      "id": "c07a",
+      "start": 61.54,
+      "end": 63.67,
+      "section": "chorus_1",
+      "lyric": "(held note)",
+      "purpose": "she raises a hand to the snow and holds the note",
+      "location": "minemi_snow",
+      "shot": "low-angle three-quarter close-up",
+      "camera": "slow tilt up",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "seed": 5821,
+        "refs": [
+          "input/character/three-quarter.png",
+          "input/character/neutral-close-up.png",
+          "input/references/minemi_snow_set.png"
+        ],
+        "prompt": "Night, the small snowy plaza-park from image 3 (snow-dusted wooden bench, a bare tree wrapped in warm string lights, old-fashioned streetlamps with warm pools of light, distant lit windows of her building). A single girl alone: low-angle three-quarter close-up from the chest up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) on the left third, her chin lifted and her shining eyes following the falling snow up and to the right, one gloved hand reaching gracefully up toward a snowflake, the other hand resting on her chest, singing one long joyful note, her mouth open in a relaxed round singing shape, her hair lifted by a light breeze. The right side of the frame is open deep blue-violet sky full of soft falling snow, with the warm streetlamp glow on her cheek. Image 1 and image 2 are her character references; image 3 is the location. Light: blue-violet snowy night, a warm amber streetlamp as the key from one side, warm string lights as a soft accent, cool moonlit fill; soft large snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design."
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings one single long held 'aah' note: her mouth stays open in one steady, relaxed singing shape from the first frame to the last, while her raised hand follows a snowflake and a light breeze moves her hair. Slow push-in.",
+      "seed": 5821,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false,
+      "takes": 2
+    },
+    {
+      "id": "c07b",
+      "start": 63.67,
+      "end": 66.1,
+      "section": "chorus_1",
+      "lyric": "(the note rises)",
+      "purpose": "lying in the snow, hair fanned out, the note rises",
+      "location": "minemi_snow",
+      "shot": "overhead close-up, lying in the snow",
+      "camera": "slow rise and gentle rotation",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "seed": 5852,
+        "refs": [
+          "input/character/neutral-close-up.png",
+          "input/character/three-quarter.png"
+        ],
+        "image": "input/references/v5_src/c07b_5852.png",
+        "prompt": "Night scene in soft blue moonlight. Top-down overhead close-up looking straight down at Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) lying on her back in fresh powder snow, framed from her shoulders up, her face large in the centre of the frame. Her long pink wavy hair is spread out flat on the white snow in every direction around her head like a big pink halo; her arms rest open on the snow below the frame, only her shoulders are visible. She sings softly up to the night sky with a blissful tender smile: relaxed gentle eyes with lowered upper lids, relaxed eyebrows, blushing cheeks, her mouth softly half-open on a sung 'ah'. The whole background is smooth deep-blue moonlit snow at night, with a warm amber streetlamp glow from the left edge; small soft snowflakes rest on her hair and fall toward the camera. Image 1 and image 2 are her character references. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design."
+      },
+      "video_prompt": "Anime style, soft cel shading. Lying in the snow she sings one single long held 'aah' note: her mouth stays open in one steady, relaxed singing shape from the first frame to the last, her eyes open and shining, while her arms sweep slowly through the soft powder; small snowflakes fall toward the camera. The camera slowly rises straight up above her.",
+      "seed": 5831,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false,
+      "takes": 2
+    },
+    {
+      "id": "v01",
+      "start": 66.1,
+      "end": 68.5,
+      "section": "verse_2 (male)",
+      "lyric": "En su casa no se habla de eso.",
+      "purpose": "silence at the family dinner",
+      "location": "dining_room",
+      "shot": "wide",
+      "camera": "static",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Cinematic 16:9 wide shot at night: a quiet family dinner in a modest Spanish apartment dining room. The shy teenage boy from image 1 (messy chestnut-brown hair, green eyes, cream knit sweater) sits silently looking down at his plate between his stern father (50s, glasses, grey sweater) and his mother (40s, short dark hair, beige cardigan). A television glows in the background. Cold, muted lighting. His eyes are OPEN with green eyes visible. Anime style, soft cel shading, clean line art.",
+        "refs": [
+          "input/references/hugo_closeup.png"
+        ],
+        "seed": 4101
+      },
+      "video_prompt": "Anime style, soft cel shading. A silent tense family dinner: cutlery clinks, nobody talks, the boy keeps his eyes down and slowly moves food around his plate. Static camera.",
+      "seed": 4101,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "description": ""
+    },
+    {
+      "id": "v02",
+      "start": 68.5,
+      "end": 71.7,
+      "section": "verse_2 (male)",
+      "lyric": "Su padre dice «ya se le pasará».",
+      "purpose": "the father plays it down",
+      "location": "dining_room",
+      "shot": "medium",
+      "camera": "static",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same dining room and same family as image 1. Medium shot of the stern father with glasses waving his hand dismissively while eating, unbothered; next to him the shy chestnut-haired boy lowers his eyes, hurt (eyes open, green). Anime style, soft cel shading, consistent characters.",
+        "refs": [
+          "keyframes/v01/v01_keyframe_production.png"
+        ],
+        "seed": 4102
+      },
+      "video_prompt": "Anime style, soft cel shading. The father with glasses makes a dismissive gesture and keeps eating; the boy beside him lowers his gaze. Static camera.",
+      "seed": 4102,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "description": ""
+    },
+    {
+      "id": "v03",
+      "start": 71.7,
+      "end": 77.6,
+      "section": "verse_2 (male)",
+      "lyric": "Su madre cambia de canal / si en la tele se besan dos chavales.",
+      "purpose": "the mother avoids the image that makes her uncomfortable",
+      "location": "living_room",
+      "shot": "medium wide",
+      "camera": "slow push-in",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the living room of the same modest apartment as image 1 (no dining table in view). ONLY TWO people: the mother from image 1 (40s, short dark hair, beige cardigan) sits on the sofa and points the TV remote at the television, frowning; beside her on the sofa sits the shy boy from image 2 (messy chestnut-brown hair, green eyes, cream knit sweater), tense, eyes open, looking at the screen. On the TV screen two young men lean in for a tender kiss (soft, tasteful). No other people. Anime style, soft cel shading, consistent characters.",
+        "refs": [
+          "keyframes/v01/v01_keyframe_production.png",
+          "input/references/hugo_closeup.png"
+        ],
+        "seed": 4113
+      },
+      "video_prompt": "Anime style, soft cel shading. On the TV two young men are about to kiss; the father frowns and quickly changes the channel with the remote while the mother points at the screen disapprovingly; the boy on the sofa freezes and looks down. Slow push-in.",
+      "seed": 4103,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "description": ""
+    },
+    {
+      "id": "v04",
+      "start": 77.6,
+      "end": 82.4,
+      "section": "verse_2 (male)",
+      "lyric": "En su móvil, Dani se llama «Daniela».",
+      "purpose": "Hugo sings his own secret (male voice = Hugo)",
+      "location": "hugo_bedroom",
+      "shot": "medium close-up",
+      "camera": "static",
+      "method": "lipsync",
+      "engine": "h3",
+      "singer": "hugo",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, a small teenage bedroom. Medium close-up of the shy boy from image 1 (messy chestnut-brown hair, green eyes, cream knit sweater) lying on his bed, the phone screen lighting his face, singing softly with a sad tender smile. His eyes are OPEN with green eyes clearly visible. Anime style, soft cel shading, consistent character design.",
+        "refs": [
+          "input/references/hugo_closeup.png",
+          "input/references/hugo_dani_party.png"
+        ],
+        "seed": 4104
+      },
+      "video_prompt": "Anime style, soft cel shading. The boy lying on his bed sings softly to himself, natural lip movement, looking at his phone with a sad tender smile, phone light on his face.",
+      "seed": 4104,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "description": ""
+    },
+    {
+      "id": "v05",
+      "start": 82.4,
+      "end": 85.6,
+      "section": "verse_2 (male)",
+      "lyric": "Borra los audios antes de cenar.",
+      "purpose": "deleting the evidence (continues the v04 shot: same room, same phone)",
+      "location": "hugo_bedroom",
+      "continuity": "continue",
+      "shot": "close-up",
+      "camera": "static",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same bedroom and lighting as image 1. Close-up of the same boy holding his phone, his thumb deleting a list of voice messages, glancing nervously toward the bedroom door, eyes open (green). Anime style, soft cel shading, consistent character design.",
+        "refs": [
+          "keyframes/v04/v04_keyframe_production.png"
+        ],
+        "seed": 4105
+      },
+      "video_prompt": "Anime style, soft cel shading. Lying on his bed, the boy's smile fades; he deletes the voice messages one by one with his thumb (we only see the back of the phone), then glances nervously toward the bedroom door off-screen to the right. Static camera.",
+      "seed": 4105,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "description": ""
+    },
+    {
+      "id": "v06",
+      "start": 85.6,
+      "end": 91.6,
+      "section": "verse_2 (male)",
+      "lyric": "Y Dani, en la suya, se quita las botas / en el rellano, antes de llamar.",
+      "purpose": "Dani hides too: the boots",
+      "location": "dani_stairwell",
+      "shot": "medium",
+      "camera": "slow tilt down to the boots",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the dimly lit stairwell landing of an apartment building. The DJ from image 1 (Dani: short dark hair with an undercut, a small mole near the corner of his mouth, dark denim jacket, silver headphones around his neck) crouches in front of his front door taking off his black leather boots before ringing, a resigned sad look, eyes open. Anime style, soft cel shading, consistent character design.",
+        "refs": [
+          "input/references/hugo_dani_party.png"
+        ],
+        "seed": 4106
+      },
+      "video_prompt": "Anime style, soft cel shading. On the dim stairwell landing, the young man slowly takes off his black leather boots, holds them in his hand, takes a breath and reaches for the doorbell. Slow tilt down to the boots.",
+      "seed": 4106,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "description": ""
+    },
+    {
+      "id": "v07a",
+      "start": 91.6,
+      "end": 94.7,
+      "section": "chorus_2",
+      "lyric": "Una petición especial,",
+      "purpose": "arms open under the snow",
+      "location": "minemi_snow",
+      "shot": "low-angle wide",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the small snowy plaza-park from image 3 (snow-dusted wooden bench, a bare tree wrapped in warm string lights, old-fashioned streetlamps with warm pools of light, distant lit windows of her building). Low-angle full-body wide shot of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) standing in the middle of the snowy plaza with her arms opened wide, face tilted up into the falling snow, singing with a radiant smile, her black dress and pink hair lightly dusted with snow. Foreground: soft snow-covered ground with a few footprints; midground: her full figure sharp on the right third; background: the string-lit tree, a streetlamp and the distant lit windows. Mood: wonder. Image 1 and image 2 are her character references; image 3 is the location. Light: blue-violet snowy night, a warm amber streetlamp as the key from one side, warm string lights as a soft accent, cool moonlit fill; soft large snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/front-neutral.png",
+          "input/character/neutral-close-up.png",
+          "input/references/minemi_snow_set.png"
+        ],
+        "seed": 5450
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings the line with clear, natural lip movement in sync with the voice, arms open, then closes her mouth in a happy smile and turns her face up into the falling snow. The camera does not move.",
+      "seed": 5450,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false
+    },
+    {
+      "id": "v07b",
+      "start": 94.7,
+      "end": 97.24,
+      "section": "chorus_2",
+      "lyric": "ahora que nadie le ve.",
+      "purpose": "singing in secret in the lantern forest",
+      "location": "minemi_forest",
+      "shot": "medium shot, waist up",
+      "camera": "slow sideways glide",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "seed": 5841,
+        "refs": [
+          "input/character/neutral-close-up.png",
+          "input/character/three-quarter.png",
+          "input/references/minemi_forest_set.png"
+        ],
+        "prompt": "Night, the snowy pine-forest clearing beside a small frozen lake from image 3 (snow-covered pines, round warm paper lanterns hanging from the branches, their golden reflections on the ice, a starry sky with a soft aurora). A single girl alone: medium close-up from the chest up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) on the left third, holding up a round glowing paper lantern beside her cheek with one gloved hand, its bright warm golden light falling fully on her face, her face large, bright and clearly lit, leaning toward the camera as if sharing a secret, singing with a playful smile, her mouth open on a sung word, her other hand relaxed at her chest. Background: the frozen lake, the snowy pines and the aurora, softly blurred. Image 1 and image 2 are her character references; image 3 is the location. Light: warm amber paper lanterns as the key from one side, cool blue moonlight fill, a faint green-violet aurora rim on her hair; small soft snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design."
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings the line with clear, natural lip movement in sync with the voice, playful and secretive, leaning a little closer to the camera; the lantern she holds sways gently and its warm light stays bright on her face. The camera glides slowly sideways.",
+      "seed": 5841,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false,
+      "takes": 2,
+      "vocals_at": 43.43
+    },
+    {
+      "id": "v07c",
+      "start": 97.24,
+      "end": 99.64,
+      "section": "chorus_2",
+      "lyric": "Que Dani le ponga una lenta",
+      "purpose": "singing close-up with the lanterns behind",
+      "location": "minemi_forest",
+      "shot": "close-up",
+      "camera": "very slow push-in",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the snowy pine-forest clearing beside a small frozen lake from image 3 (snow-covered pines, round warm paper lanterns hanging from the branches, their golden reflections on the ice, a starry sky with a soft aurora). A single girl alone: close-up from the collarbones up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs), facing the camera with her head slightly tilted, singing with warm hopeful eyes, her mouth open on a sung word. Background: round golden lantern bokeh, its reflections on the ice and a soft green-violet aurora glow. Image 1 and image 2 are her character references; image 3 is the location. Light: warm amber paper lanterns as the key from one side, cool blue moonlight fill, a faint green-violet aurora rim on her hair; small soft snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/neutral-close-up.png",
+          "input/character/three-quarter.png",
+          "input/references/minemi_forest_set.png"
+        ],
+        "seed": 5750
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings the line with clear, natural lip movement in sync with the voice, with warm hopeful eyes on the camera and a small sway of her head; golden lantern lights shimmer behind her. Very slow push-in.",
+      "seed": 5750,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false,
+      "takes": 2,
+      "vocals_at": 45.97
+    },
+    {
+      "id": "v08",
+      "start": 99.64,
+      "end": 103.5,
+      "section": "chorus_2 (female)",
+      "lyric": "Que Dani le ponga una lenta / y le deje bailarla con él.",
+      "purpose": "what the letter asks for: Dani picks the slow song",
+      "location": "community_hall",
+      "shot": "medium",
+      "camera": "slow dolly-in",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Cinematic 16:9 medium shot in the same community hall as image 1, hours before the party: the hall is EMPTY, lights not switched on yet, only warm work lights. The DJ from image 1 (Dani: short dark hair with an undercut, a small mole near the corner of his mouth, dark denim jacket, silver headphones around his neck, black fingerless glove) stands ALONE at the turntables holding a vinyl record of a slow song and smiling softly to himself, eyes open. He is the only person in the image. Anime style, soft cel shading, consistent character design.",
+        "refs": [
+          "input/references/dani_dj_crop.png"
+        ],
+        "seed": 4128
+      },
+      "video_prompt": "Anime style, soft cel shading. Alone in the empty hall, the DJ looks at the vinyl record of a slow song, smiles to himself and places it on the turntable. Nobody else is in the hall. Slow dolly-in.",
+      "seed": 4108,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "description": ""
+    },
+    {
+      "id": "v09a",
+      "start": 103.5,
+      "end": 106.6,
+      "section": "chorus_2",
+      "lyric": "Si pregunta quién la ha pedido,",
+      "purpose": "walks to camera singing (medium shot so the lip-sync reads)",
+      "location": "minemi_snow",
+      "shot": "medium close-up, waist up",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the small snowy plaza-park from image 3 (snow-dusted wooden bench, a bare tree wrapped in warm string lights, old-fashioned streetlamps with warm pools of light, distant lit windows of her building). Medium close-up framed from the waist to just above her hair, the face large and central (her head takes about 40 percent of the frame height): Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) walking toward the camera through the falling snow, arms relaxed at her sides, singing to the camera with a cheeky warm smile, her mouth open on a sung word, snowflakes in her pink hair. Background: the string-lit tree and a streetlamp in soft bokeh. Image 1 and image 2 are her character references; image 3 is the location. Light: blue-violet snowy night, a warm amber streetlamp as the key from one side, warm string lights as a soft accent, cool moonlit fill; soft large snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/neutral-close-up.png",
+          "input/character/three-quarter.png",
+          "input/references/minemi_snow_set.png"
+        ],
+        "seed": 5473
+      },
+      "video_prompt": "Anime style, soft cel shading. She walks slowly toward the camera through the falling snow and sings the line with clear, natural lip movement in sync with the voice, smiling at the camera; the camera glides back at her pace and keeps her waist-up in frame.",
+      "seed": 5470,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false
+    },
+    {
+      "id": "v09b",
+      "start": 106.6,
+      "end": 109.9,
+      "section": "chorus_2",
+      "lyric": "tú dile bajito",
+      "purpose": "close-up: sings softly under the streetlamp",
+      "location": "minemi_snow",
+      "shot": "close-up",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the small snowy plaza-park from image 3 (snow-dusted wooden bench, a bare tree wrapped in warm string lights, old-fashioned streetlamps with warm pools of light, distant lit windows of her building). A single girl alone in the empty plaza: close-up framed from the collarbones up, showing only the face, hair, choker and dress collar of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs), three-quarter view, singing softly and tenderly, almost a whisper: relaxed eyebrows, shining eyes, a small gentle smile with slightly parted lips, snowflakes on her pink hair. Midground: her face sharp on the left third, empty space in front of her gaze; background: the warm streetlamp glow blurred; clear crisp night air. Mood: tenderness. Image 1 and image 2 are her character references; image 3 is the location. Light: blue-violet snowy night, a warm amber streetlamp as the key from one side, warm string lights as a soft accent, cool moonlit fill; soft large snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/neutral-close-up.png",
+          "input/character/three-quarter.png",
+          "input/references/minemi_snow_set.png"
+        ],
+        "seed": 5503
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings the line with clear, natural lip movement in sync with the voice, softly and tenderly; snowflakes drift in the clear air. The camera does not move.",
+      "seed": 5480,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false
+    },
+    {
+      "id": "v10",
+      "start": 109.9,
+      "end": 115.52,
+      "section": "chorus_2",
+      "lyric": "que es pa' un amigo. (nota sostenida)",
+      "purpose": "dances from the waist up and holds the note, looking at camera",
+      "location": "minemi_snow",
+      "shot": "medium shot, waist up",
+      "camera": "very slow push-in",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "seed": 5871,
+        "refs": [
+          "input/character/three-quarter.png",
+          "input/character/neutral-close-up.png",
+          "input/references/minemi_snow_set.png"
+        ],
+        "prompt": "Night, the small snowy plaza-park from image 3 (snow-dusted wooden bench, a bare tree wrapped in warm string lights, old-fashioned streetlamps with warm pools of light, distant lit windows of her building). A single girl alone: medium shot framed from the waist up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) in the centre, her face large and clearly lit by the streetlamp, dancing as she sings: one gloved hand resting on her heart, the other arm held out gracefully to the side with the palm facing down and relaxed fingers, plain clean black gloves, her shoulders tilted in a gentle sway, singing to the camera with a bright happy smile, her mouth open on a sung word, her hair swinging lightly. The night air is clear: only small, separate, round white snowflakes fall straight down, far apart. Background: the string-lit tree, the streetlamp and lit windows in soft bokeh. Image 1 and image 2 are her character references; image 3 is the location. Light: blue-violet snowy night, a warm amber streetlamp as the key from one side, warm string lights as a soft accent, cool moonlit fill; soft large snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design."
+      },
+      "video_prompt": "Anime style, soft cel shading. Facing the camera the whole time, she sings the line with clear, natural lip movement in sync with the voice, dancing with a gentle sway from side to side, one hand on her heart and the other arm moving softly with the rhythm, and holds the final long note with her mouth open in one steady singing shape until the end. Small separate snowflakes fall straight down through clear air. Very slow push-in.",
+      "seed": 5871,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false,
+      "takes": 2
+    },
+    {
+      "id": "b01",
+      "start": 115.52,
+      "end": 119.06,
+      "section": "bridge",
+      "lyric": "Espera, que me vuelve a escribir.",
+      "purpose": "stops dancing: the phone buzzes (male voice: mouth closed)",
+      "location": "minemi_snow",
+      "shot": "medium close-up",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the small snowy plaza-park from image 3 (snow-dusted wooden bench, a bare tree wrapped in warm string lights, old-fashioned streetlamps with warm pools of light, distant lit windows of her building). Medium close-up from the chest up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) who has just stopped dancing in the snow, holding her phone in one gloved hand at chest height and looking down at it with a surprised curious smile; she reads the screen, so the camera sees the BACK of the phone, a soft glow on her chin. Foreground: soft snowflakes; midground: her sharp on the right third; background: the string-lit tree in bokeh. Image 1 and image 2 are her character references; image 3 is the location. Light: blue-violet snowy night, a warm amber streetlamp as the key from one side, warm string lights as a soft accent, cool moonlit fill; soft large snowflakes falling. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted snowy background with soft brush edges, calm composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing.",
+        "refs": [
+          "input/character/three-quarter.png",
+          "input/character/neutral-close-up.png",
+          "input/references/minemi_snow_set.png"
+        ],
+        "seed": 5500
+      },
+      "video_prompt": "Anime style, soft cel shading. She stops, her phone buzzes in her gloved hand, she lifts it and reads the screen with a curious smile; the back of the phone stays toward the camera; snow keeps falling. The camera does not move. Lips stay closed the whole time: nobody speaks or sings.",
+      "seed": 5500,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "crowd": false
+    },
+    {
+      "id": "b02",
+      "start": 119.06,
+      "end": 122.24,
+      "section": "bridge",
+      "lyric": "«Ha puesto una lenta». «Ha cogido el micro».",
+      "purpose": "Hugo takes the mic",
+      "location": "community_hall",
+      "shot": "medium",
+      "camera": "locked",
+      "description": "Hugo, Dani (background)",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same community hall, party starting, lights dimming to warm. Medium shot of Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) in the foreground reaching for a microphone on the DJ table, nervous; the DJ in the background at the turntables. Foreground sharp, background crowd blurred into bokeh. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: dim hall with warm string lights and one cool stage spot as the key. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition. Foreground: the blurred edge of a speaker cabinet. The microphone is the only object held in hand.",
+        "refs": [
+          "input/references/hugo_dani_party.png"
+        ],
+        "seed": 5231
+      },
+      "video_prompt": "Anime style, soft cel shading. The shy boy slowly takes the microphone, swallowing nervously, while slow music starts and lights dim. Lips stay closed the whole time: nobody speaks or sings. One small gesture only, everything else stays still. The camera does not move. The shot ends on a held image.",
+      "seed": 5231,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": true,
+      "continuity": "none"
+    },
+    {
+      "id": "b03",
+      "start": 122.24,
+      "end": 124.7,
+      "section": "bridge",
+      "lyric": "«Ha preguntado quién la ha pedido».",
+      "purpose": "Dani asks",
+      "location": "community_hall",
+      "shot": "medium",
+      "camera": "locked",
+      "description": "Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same community hall at a dim party. Medium shot of Dani (DJ from the reference: short black hair with a shaved undercut, a clearly visible round dark mole on his left cheek beside the left corner of his mouth, dark denim jacket over a black tee, silver headphones around his neck, black fingerless leather glove) at the turntables, holding a microphone near his chin and looking out at the guests thoughtfully; his lips are pressed together, mouth closed, he does not speak or sing. Foreground sharp, background crowd heavily blurred into soft bokeh. Light: dim hall with warm string lights and one cool stage spot as the key. Foreground: the blurred edge of a speaker cabinet. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/dani_dj_crop.png"
+        ],
+        "seed": 5302
+      },
+      "video_prompt": "Anime style, soft cel shading. He lifts the microphone slightly and scans the room with a curious look. Mouth closed: he does not speak or sing, his lips stay sealed the whole shot. The camera does not move. The shot ends on his curious look.",
+      "seed": 5302,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": true,
+      "continuity": "none"
+    },
+    {
+      "id": "b04",
+      "start": 124.7,
+      "end": 126.3,
+      "section": "bridge",
+      "lyric": "«Me está mirando a mí».",
+      "purpose": "Dani's look (Hugo's POV)",
+      "location": "community_hall",
+      "shot": "close-up (POV)",
+      "camera": "locked",
+      "description": "Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same community hall at a dim party. Close-up of Dani (DJ from the reference: short black hair with a shaved undercut, a clearly visible round dark mole on his left cheek beside the left corner of his mouth, dark denim jacket over a black tee, silver headphones around his neck, black fingerless leather glove) looking straight into the camera, a soft closed-mouth smile, eyes open. A tiny round dark beauty mark, the size of a small dot, sits just beside the left corner of his mouth, exactly as in the reference; it stays a small detail. Coloured party-light bokeh behind. Light: dim hall with warm string lights and one cool stage spot as the key. Foreground: the blurred edge of a speaker cabinet. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/dani_dj_crop.png"
+        ],
+        "seed": 5294
+      },
+      "video_prompt": "Anime style, soft cel shading. His head stays still, only his eyes move toward the camera and a slight smile forms; the small round mole stays fixed beside the corner of his mouth. Lips stay closed. The camera does not move. The shot ends on the held smile.",
+      "seed": 5294,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": false,
+      "continuity": "none",
+      "takes": 2
+    },
+    {
+      "id": "b05",
+      "start": 126.3,
+      "end": 129.0,
+      "section": "bridge",
+      "lyric": "«Minemi, ¿qué digo?»",
+      "purpose": "Minemi is moved (silent reaction)",
+      "location": "minemi_room",
+      "shot": "medium close-up",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same Christmas bedroom as before. Medium close-up from the chest up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) holding her phone in ONE hand (her left hand) up in front of her chest, the camera sees the back of the phone; her other arm rests down out of frame below the desk. Exactly ONE hand is visible in the whole image, no hand at her face. Her eyes are wide open with the rose-red irises visible, a silent excited gasp, lips together. Warm fairy-light glow from the left as key, phone glow on her chin. Normal anime proportions. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/three-quarter.png",
+          "input/character/neutral-close-up.png"
+        ],
+        "seed": 5310
+      },
+      "video_prompt": "Anime style, soft cel shading. She reacts silently: her eyes widen, her gaze drifts to the phone and back to the camera, she bites her lip. Her one hand keeps holding the phone; her other arm stays out of frame. Lips closed. The camera does not move. The shot ends on her wide-eyed hopeful look.",
+      "seed": 5310,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut"
+    },
+    {
+      "id": "b06",
+      "start": 129.0,
+      "end": 130.12,
+      "section": "bridge",
+      "lyric": "¿Pa' un amigo?",
+      "purpose": "Minemi's mischievous wink",
+      "location": "minemi_room",
+      "shot": "medium close-up",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same Christmas bedroom as image 1. Medium close-up from the chest up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) with a playful teasing half-smile and one raised eyebrow, looking at the camera. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: dim cool room light with warm fairy-light glow as the key. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition.",
+        "refs": [
+          "input/character/three-quarter.png",
+          "input/character/neutral-close-up.png"
+        ],
+        "seed": 5240
+      },
+      "video_prompt": "Anime style, soft cel shading. She asks a short teasing question to the camera with a half-smile and natural lip movement. The camera does not move.",
+      "seed": 5240,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "singer": "minemi"
+    },
+    {
+      "id": "b07",
+      "start": 130.12,
+      "end": 132.74,
+      "section": "bridge",
+      "lyric": "Pa' mí. Pa' mí.",
+      "purpose": "Hugo answers by TYPING (the voice is female: mouth closed)",
+      "location": "community_hall",
+      "shot": "close-up over-the-shoulder",
+      "camera": "very slow push-in",
+      "description": "Hugo",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same community hall, warm pink and blue party-light bokeh. Close-up of Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) typing a reply with his thumbs on his phone held near his chest (we see the BACK of the phone, no readable screen), eyes open and shining, blushing, a brave tender expression, mouth closed, not speaking. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: dim hall with warm string lights and one cool stage spot as the key. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition.",
+        "refs": [
+          "input/references/hugo_fullbody_v2.png",
+          "input/references/hugo_dani_party.png"
+        ],
+        "seed": 5250
+      },
+      "video_prompt": "Anime style, soft cel shading. The shy boy types his answer on the phone with trembling thumbs, a small brave smile forming, breath held. Lips stay closed the whole time: nobody speaks or sings. One small gesture only, everything else stays still. Very slow push-in over the whole shot. The shot ends on a held image.",
+      "seed": 5250,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": false
+    },
+    {
+      "id": "d01",
+      "start": 132.74,
+      "end": 138.0,
+      "section": "chorus_3",
+      "lyric": "(the beat returns)",
+      "purpose": "Hugo waits as the chords bloom",
+      "location": "community_hall",
+      "shot": "medium wide",
+      "camera": "locked",
+      "description": "Hugo",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same community hall, lights now warm golden, guests softly blurred. ONE boy in the foreground: medium shot of Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) standing on the left third of the frame at the edge of the dance floor, clutching a microphone to his chest, looking across the room toward the DJ booth that is small and blurred far in the right background. Nobody is dancing; guests stand around chatting in soft bokeh. Eyes open, green, hopeful and nervous. Light: warm golden key from the string lights, soft bloom. Foreground: a blurred garland at the frame edge. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/hugo_fullbody_v2.png"
+        ],
+        "seed": 5297
+      },
+      "video_prompt": "Anime style, soft cel shading. He stands nervously, lowers the microphone, looks toward the booth; warm golden lights bloom behind him. Lips stay closed the whole time: nobody speaks or sings. One small gesture only, everything else stays still. The camera does not move. The shot ends on a held image.",
+      "seed": 5297,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": true,
+      "continuity": "none"
+    },
+    {
+      "id": "d02",
+      "start": 138.0,
+      "end": 142.0,
+      "section": "chorus_3",
+      "lyric": "(no voice)",
+      "purpose": "Dani leaves the stage and crosses the hall",
+      "location": "community_hall",
+      "shot": "tracking medium",
+      "camera": "slow tracking",
+      "description": "Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same community hall, warm golden lights. Dani (DJ from the reference: short black hair with a shaved undercut, a clearly visible round dark mole on his left cheek beside the left corner of his mouth, dark denim jacket over a black tee, silver headphones around his neck, black fingerless leather glove) walks across the dance floor from the DJ booth toward the camera's left, headphones off his ears around his neck, determined and tender; guests parted around him, heavily blurred bokeh. Foreground sharp. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: the warmest golden key light of the film, gentle bloom, floating sparkles. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition.",
+        "refs": [
+          "input/references/dani_dj_crop.png",
+          "input/references/party_dance_wide.png"
+        ],
+        "seed": 5307
+      },
+      "video_prompt": "Anime style, soft cel shading. The DJ walks across the dance floor at an unhurried pace with calm determination, guests blur softly behind him. Lips stay closed. Slow lateral tracking. Ends with him stopping, looking ahead.",
+      "seed": 5307,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": true
+    },
+    {
+      "id": "d03",
+      "start": 142.0,
+      "end": 149.2,
+      "section": "chorus_3",
+      "lyric": "Una petición especial, / ahora que todos les ven.",
+      "purpose": "Dani holds out his hand, in front of everyone",
+      "location": "community_hall",
+      "shot": "medium two-shot",
+      "camera": "locked",
+      "description": "Hugo, Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Keep image 1 exactly the same (composition, both boys, poses, joined hands, golden lighting, blurred guests). Change only the black-haired boy in the denim jacket: add a clearly visible round dark mole on his left cheek just beside the corner of his mouth (to the right of his mouth in the picture), like the boy in image 2, about the size of his pupil. The chestnut-haired boy stays exactly as he is, with his green eyes. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/mole_src/d03_approved_kf.png",
+          "input/references/dani_mole_ref_side.png"
+        ],
+        "seed": 5327
+      },
+      "video_prompt": "Anime style, soft cel shading. Hugo gently lays his hand on top of Dani's open palm (palm down, fingers resting, not a handshake), Dani softly closes his fingers around it; they stay like that, still, sharing a small shared smile; nothing else moves. The camera does not move. The shot ends with the hands joined palm-over-palm. His head stays nearly still; the round dark mole stays fixed on his cheek beside the corner of his mouth. The black-haired boy keeps his dark brown eyes and his lips stay closed; the chestnut-haired boy keeps his green eyes.",
+      "seed": 5327,
+      "params": {
+        "width": 1024,
+        "height": 576
+      },
+      "transition": "cut",
+      "crowd": true,
+      "takes": 2,
+      "continuity": "none"
+    },
+    {
+      "id": "d04",
+      "start": 149.2,
+      "end": 153.3,
+      "section": "chorus_3",
+      "lyric": "Dani le guardaba una lenta.",
+      "purpose": "the song he had been saving for him",
+      "location": "community_hall",
+      "shot": "medium two-shot",
+      "camera": "locked",
+      "description": "Hugo, Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same community hall. Dani (DJ from the reference: short black hair with a shaved undercut, a clearly visible round dark mole on his left cheek beside the left corner of his mouth, dark denim jacket over a black tee, silver headphones around his neck, black fingerless leather glove) shows a black vinyl record he kept for the boy, holding it toward Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) who stares at it with wide green eyes, moved and blushing. Warm golden light, soft bokeh. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: the warmest golden key light of the film, gentle bloom, floating sparkles. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition.",
+        "refs": [
+          "input/references/hugo_dani_party.png",
+          "input/references/party_dance_wide.png"
+        ],
+        "seed": 5290
+      },
+      "video_prompt": "Anime style, soft cel shading. The DJ shows the vinyl he kept, the boy looks at it moved, tears of joy forming. Lips stay closed the whole time: nobody speaks or sings. One small gesture only, everything else stays still. The camera does not move. The shot ends on a held image.",
+      "seed": 5290,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": true
+    },
+    {
+      "id": "d05",
+      "start": 153.3,
+      "end": 156.28,
+      "section": "chorus_3",
+      "lyric": "«Ven, que la puse por ti».",
+      "purpose": "hands meet",
+      "location": "community_hall",
+      "shot": "insert hands",
+      "camera": "very slow push-in",
+      "description": "Hugo, Dani (hands)",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Close-up of exactly ONE hand, an open hand wearing a black fingerless glove with a rolled denim jacket cuff, held out palm up toward the camera as an invitation to dance, fingers relaxed; one thumb and four fingers, simple clear shape; warm golden sparkles and soft golden bokeh of a dance hall behind, shallow depth of field. Only this one hand and forearm are in frame: no other hand, no face. Light: warm golden key from the left, soft bloom. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [],
+        "seed": 5432
+      },
+      "video_prompt": "Anime style, soft cel shading. The open hand stays held out palm up, the fingers curl once softly in a gentle come-with-me gesture, then relax and hold still. Golden sparkles drift in the bokeh. Exactly one hand in frame the whole time. The camera does not move. The shot ends on the open hand.",
+      "seed": 5432,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": false,
+      "continuity": "none"
+    },
+    {
+      "id": "d06",
+      "start": 156.28,
+      "end": 160.52,
+      "section": "chorus_3",
+      "lyric": "Si preguntan quién la ha pedido,",
+      "purpose": "the dance, in front of everyone",
+      "location": "community_hall",
+      "shot": "wide",
+      "camera": "slow orbit",
+      "description": "Hugo, Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Keep image 1 exactly the same (composition, both boys, their poses and hands, the golden lighting). Change only three things: (1) the black-haired boy's visible eye becomes a dark brown iris with a lighter brown ring, a black pupil and one clear white highlight dot, exactly like the eyes of the boy in image 2; (2) everyone in the hall except the two boys becomes very soft, heavily blurred golden bokeh with no discernible faces; (3) both boys keep their lips closed. The chestnut-haired boy keeps his green eyes. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/mole_src/d06_v3_kf.png",
+          "input/references/dani_mole_ref.png"
+        ],
+        "seed": 5310,
+        "image": "input/references/mole_src/d06_v4_kf_bokeh.png"
+      },
+      "video_prompt": "Anime style, soft cel shading. The two boys sway gently in a slow dance, foreheads close; the guests stay a soft golden blur. Lips stay closed the whole time: nobody speaks or sings. The black-haired boy keeps his dark brown eyes with their white highlight; the chestnut-haired boy keeps his green eyes. His head stays nearly still. Slow orbit.",
+      "seed": 5310,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": true,
+      "continuity": "none",
+      "takes": 2
+    },
+    {
+      "id": "d07a",
+      "start": 160.52,
+      "end": 162.7,
+      "section": "chorus_3",
+      "lyric": "lo dice bajito:",
+      "purpose": "Minemi sings it softly, like a secret, among candles",
+      "location": "minemi_greenhouse",
+      "shot": "close-up",
+      "camera": "very slow push-in",
+      "description": "Minemi",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "seed": 5942,
+        "refs": [
+          "input/character/three-quarter.png",
+          "input/character/neutral-close-up.png",
+          "input/references/minemi_greenhouse_close.png"
+        ],
+        "image": "input/references/v5_src/d07a_5942.png",
+        "prompt": "Night, inside the small old glass greenhouse from image 3 at night (curved iron-and-glass walls with snow on the panes, many small candles glowing in glass jars, white roses, ferns, climbing leaves, snow falling outside under a blue moon). A single girl alone: intimate close-up from the collarbones up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) in three-quarter view, resting her cheek softly on her gloved hand, whisper-singing with a tender little smile: relaxed gentle eyes with lowered upper lids, soft relaxed eyebrows, blushing cheeks, her small mouth softly half-open, her face large and fully lit by the candles. Background: a shelf of candle jars right behind her, melted into big round golden bokeh lights against the dark blue glass, very blurred. Image 1 and image 2 are her character references; image 3 is the location. Light: warm amber candlelight as the key on her face, soft blue moonlight rim on her hair through the glass. It is warm and dry inside: the snow falls only outside, behind the glass. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted background with soft brush edges, calm tender composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design."
+      },
+      "video_prompt": "Anime style, soft cel shading. She sings the line with clear, natural lip movement in sync with the voice, very softly and close, like telling a secret, with tiny tender movements of her head; the candle flames flicker. Very slow push-in.",
+      "seed": 5910,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "singer": "minemi",
+      "crowd": false,
+      "takes": 2
+    },
+    {
+      "id": "d07b",
+      "start": 162.7,
+      "end": 164.4,
+      "section": "chorus_3",
+      "lyric": "pa' mí. Pa' mí. (lo dice Hugo)",
+      "purpose": "she goes quiet, moved: a candle between her hands",
+      "location": "minemi_greenhouse",
+      "shot": "close-up, three-quarter",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, inside the small old glass greenhouse from image 3 at night (curved iron-and-glass walls with snow on the panes, many small candles glowing in glass jars, white roses, ferns, climbing leaves, snow falling outside under a blue moon). A single girl alone: three-quarter close-up from the chest up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) holding one small candle jar with both gloved hands in front of her chest, its golden light glowing up on her face, her eyes open and glistening with emotion, a small closed-mouth smile with her lips together. Background: the snow-covered glass and the blue moon, softly blurred, a few white roses at the frame edge. Image 1 and image 2 are her character references; image 3 is the location. Light: warm amber candlelight as the key on her face, soft blue moonlight rim on her hair through the glass. It is warm and dry inside: the snow falls only outside, behind the glass. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted background with soft brush edges, calm tender composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/three-quarter.png",
+          "input/character/neutral-close-up.png",
+          "input/references/minemi_greenhouse_set.png"
+        ],
+        "seed": 5920
+      },
+      "video_prompt": "Anime style, soft cel shading. A silent, tender moment: she takes a slow breath, her glistening eyes lift from the candle toward the camera, her lips gently pressed together in a calm, moved, closed-mouth smile from start to end; the candle flame flickers on her face. The camera does not move.",
+      "seed": 5920,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "crowd": false,
+      "takes": 2
+    },
+    {
+      "id": "o01",
+      "start": 164.4,
+      "end": 166.94,
+      "section": "outro",
+      "lyric": "Bailaron la lenta entera.",
+      "purpose": "she slow-dances alone among the candles (male voice: silent)",
+      "location": "minemi_greenhouse",
+      "shot": "medium shot, waist up",
+      "camera": "slow orbit",
+      "description": "Minemi",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "seed": 5962,
+        "refs": [
+          "input/character/neutral-close-up.png",
+          "input/character/three-quarter.png",
+          "input/references/minemi_greenhouse_b.png"
+        ],
+        "image": "input/references/v5_src/o01_5962.png",
+        "prompt": "Night, inside the small old glass greenhouse from image 3 at night (curved iron-and-glass walls with snow on the panes, many small candles glowing in glass jars, white roses, ferns, climbing leaves, snow falling outside under a blue moon). A single girl alone: medium shot from the waist up, of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, two separate black hair clips, an '=' clip on her right side and an 'X' clip on her left side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) slow-dancing by herself: one gloved hand resting on her heart, the other arm held out gracefully to the side with the palm facing down and relaxed fingers, her shoulders tilted in a gentle sway, her hair swinging lightly, facing the camera, her head tilted, her eyes open, warm and dreamy, rosy cheeks, a happy tender smile with her mouth closed and both lips touching. Around her: shelves of glowing candle jars, white roses and ferns, and above her the glass roof with falling snow and the moon behind it. Image 1 and image 2 are her character references; image 3 is the location. Light: warm amber candlelight as the key on her face, soft blue moonlight rim on her hair through the glass. It is warm and dry inside: the snow falls only outside, behind the glass. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, hand-painted background with soft brush edges, calm tender composition. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design."
+      },
+      "video_prompt": "Anime style, soft cel shading. A silent, dreamy moment: she slow-dances in place, swaying gently from side to side, one hand on her heart and the other arm moving softly with the rhythm, her lips gently pressed together in a calm, moved, closed-mouth smile from start to end; her hair follows the sway and the candle lights shimmer around her. The camera moves in a slow gentle arc around her.",
+      "seed": 5930,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "crowd": false,
+      "takes": 2
+    },
+    {
+      "id": "o02",
+      "start": 166.94,
+      "end": 170.16,
+      "section": "outro",
+      "lyric": "Se pisaron al girar.",
+      "purpose": "OOPS! they step on each other's toes: both faces",
+      "location": "community_hall",
+      "shot": "medium two-shot, waist up",
+      "camera": "locked",
+      "description": "Hugo, Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same golden community hall during the slow dance. Medium two-shot from the waist up, feet out of frame: Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) on the left third and Dani (DJ from the reference: short black hair with a shaved undercut, a clearly visible round dark mole on his left cheek beside the left corner of his mouth, dark denim jacket over a black tee, silver headphones around his neck, black fingerless leather glove) on the right third, dancing close, Dani's hand on Hugo's waist and their other hands joined; both have just glanced down with wide eyes and small awkward embarrassed smiles, cheeks flushing pink, a sudden 'oops' moment; the round dark mole on Dani's left cheek beside the corner of his mouth. Everyone else in the hall is heavily blurred into soft golden bokeh: only the two boys are sharp. Foreground: a blurred golden garland at the frame edge. Light: warm golden key from the mirror ball and string lights, soft bloom. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing.",
+        "refs": [
+          "input/references/hugo_dani_party.png",
+          "input/references/party_dance_wide.png"
+        ],
+        "seed": 5530,
+        "image": "input/references/mole_src/o02_v2_kf_bokeh.png"
+      },
+      "video_prompt": "Anime style, soft cel shading. Dancing close, they both suddenly wince and glance down at their feet, then look at each other with wide eyes and small embarrassed smiles, cheeks flushing; they keep swaying close together. Exactly four hands. The camera does not move. Lips stay closed the whole time: nobody speaks or sings.",
+      "seed": 5530,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none",
+      "crowd": true
+    },
+    {
+      "id": "o03",
+      "start": 170.16,
+      "end": 174.18,
+      "section": "outro",
+      "lyric": "Los dos dijeron «perdón».",
+      "purpose": "'sorry' (male voice = Hugo)",
+      "location": "community_hall",
+      "shot": "medium close-up over-the-shoulder",
+      "camera": "locked",
+      "description": "Hugo",
+      "method": "lipsync",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Same hall. Medium close-up from the chest up of Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) dancing, sheepishly apologising with an embarrassed smile; the blurred shoulder of Dani's denim jacket in the foreground. Warm golden bokeh. Eyes open. Anime style, soft cel shading, clean line art, consistent character design. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: low warm golden key from the left, soft shadows. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition.",
+        "refs": [
+          "input/references/hugo_fullbody_v2.png",
+          "input/references/hugo_dani_party.png"
+        ],
+        "seed": 5350
+      },
+      "video_prompt": "Anime style, soft cel shading. The shy boy speaks and stumbles over his words with natural lip movement, embarrassed and blushing, then gives a small sheepish laugh. The camera does not move.",
+      "seed": 5451,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "singer": "hugo",
+      "crowd": false,
+      "takes": 2
+    },
+    {
+      "id": "o04",
+      "start": 174.18,
+      "end": 177.16,
+      "section": "outro",
+      "lyric": "Ninguno se soltó.",
+      "purpose": "the hands do not let go",
+      "location": "community_hall",
+      "shot": "close-up hands, dolly out",
+      "camera": "locked",
+      "description": "Hugo, Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Macro close-up, slightly wider so the hands are small in frame, of exactly two hands: Hugo's hand in a cream knit sweater cuff rests palm-down inside Dani's open gloved palm (black fingerless glove, rolled denim jacket cuff), the fingers loosely curled together, NOT interlaced; each hand has one thumb and four fingers, simple clear shapes; held low and gently swaying; warm golden light, soft golden bokeh and sparkles of a dance hall behind, shallow depth of field. Only the two hands and forearms are in frame, no faces. Light: low warm golden key from the left. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [],
+        "seed": 5480
+      },
+      "video_prompt": "Anime style, soft cel shading. The two joined hands sway very gently together and never let go; the fingers stay loosely curled together, not interlaced. Golden sparkles drift in the bokeh. Exactly two hands in frame. The camera does not move. The shot ends on the hands still joined.",
+      "seed": 5480,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "crowd": false,
+      "continuity": "none"
+    },
+    {
+      "id": "t01a",
+      "start": 177.16,
+      "end": 182.2,
+      "section": "tail",
+      "lyric": "Con cariño, Minemi.",
+      "purpose": "REVEAL: Hugo is the one writing the letter (Minemi's voice-over, no lip-sync)",
+      "location": "hugo_bedroom",
+      "shot": "medium shot",
+      "camera": "very slow push-in",
+      "description": "Hugo",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, Hugo's small teenage bedroom. Medium shot of Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) sitting at his desk in the warm light of a small desk lamp, writing a letter to Santa with a pen on a sheet of paper, a soft private smile, eyes open looking down at the letter; snow falls outside the dark window behind him. The paper shows only soft handwritten lines, no readable words. Foreground: the soft edge of the desk lamp; midground: Hugo sharp on the right third. Light: warm desk-lamp key from the left, cool blue night through the window. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing.",
+        "refs": [
+          "input/references/hugo_fullbody_v2.png"
+        ],
+        "seed": 5540
+      },
+      "video_prompt": "Anime style, soft cel shading. He writes slowly, pauses, and a small smile grows as he keeps writing; snow drifts past the window. Very slow push-in. Lips stay closed the whole time: nobody speaks or sings.",
+      "seed": 5540,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut"
+    },
+    {
+      "id": "t01b",
+      "start": 182.2,
+      "end": 186.38,
+      "section": "tail",
+      "lyric": "Posdata, Santa… mi petición de verdad:",
+      "purpose": "his hand signs and folds the letter",
+      "location": "hugo_bedroom",
+      "shot": "close-up insert, hands",
+      "camera": "locked",
+      "description": "Hugo (hand only)",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Close-up insert at desk level in the same bedroom as image 2: Hugo's hand in the cream knit sweater cuff signs the bottom of the letter with a small flourish next to the pen; the warm desk lamp light, the dark snowy window softly blurred behind. Only one hand and the paper are in frame, no face. The paper shows only soft handwritten lines, no readable words. Light: warm desk-lamp key from the left. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/hugo_fullbody_v2.png",
+          "keyframes/t01a/t01a_keyframe_production.png"
+        ],
+        "seed": 5550
+      },
+      "video_prompt": "Anime style, soft cel shading. His hand signs the letter with a small flourish, then folds the sheet neatly in half and smooths the crease. Exactly one hand in frame. The camera does not move.",
+      "seed": 5550,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut",
+      "continuity": "none"
+    },
+    {
+      "id": "t02",
+      "start": 186.38,
+      "end": 190.8,
+      "section": "tail",
+      "lyric": "que en el móvil de Hugo, Daniela vuelva a ser Dani.",
+      "purpose": "wish 1: the contact is Dani again",
+      "location": "hugo_bedroom",
+      "shot": "over-the-shoulder insert",
+      "camera": "locked",
+      "description": "Hugo",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the same small teenage bedroom as image 1. Hugo (shy teenage boy from the reference: messy chestnut-brown hair, green eyes open, blushing, oversized cream knit sweater) lies on his bed holding his phone in front of him, looking at it with a soft happy smile; the camera sees the BACK of the phone, the screen is not visible. Plain soft blush on his cheeks, a clean face with no marks or symbols. The phone's glow lights his cheek softly. Eyes open, green. Light: cool blue night key with the soft glow from the phone as accent. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/references/hugo_fullbody_v2.png"
+        ],
+        "seed": 5441
+      },
+      "video_prompt": "Anime style, soft cel shading. He looks at his phone and a smile blooms, then he exhales and settles. The back of the phone stays toward the camera. Mouth closed. The camera does not move. The shot ends on his happy smile.",
+      "seed": 5441,
+      "params": {
+        "width": 1344,
+        "height": 768
+      },
+      "transition": "cut"
+    },
+    {
+      "id": "t03",
+      "start": 190.8,
+      "end": 196.5,
+      "section": "tail",
+      "lyric": "Y que Dani entre en casa con las botas puestas.",
+      "purpose": "wish 2: he walks in with his boots on",
+      "location": "dani_stairwell",
+      "shot": "medium",
+      "camera": "locked",
+      "description": "Dani",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the same dimly lit stairwell landing as image 1. Dani (DJ from the reference: short black hair with a shaved undercut, a clearly visible round dark mole on his left cheek beside the left corner of his mouth, dark denim jacket over a black tee, silver headphones around his neck, black fingerless leather glove) stands at his front door with his black leather boots ON, a calm closed-mouth smile with his lips pressed together; the door opens onto warm yellow light and he steps in. Eyes open. Anime style, soft cel shading, clean line art, consistent character design. Mouth closed, lips together: nobody is speaking or singing. Composition: three depth layers (soft out-of-focus frame edge such as a curtain, garland or blurred shoulder, sharp subject on a third of the frame, simpler painted background), eye-line leading into empty space. Light: cool blue night light as key with a single warm lamp or window accent. 2D hand-drawn anime film look, flat cel shading with two-tone soft shadows, clean even line art, matte painted background, calm composition. Mouth closed, lips pressed together; he does not speak or sing. Both of his hands are empty and hang at his sides: he carries nothing, no boots in his hands; the boots are only on his feet.",
+        "refs": [
+          "input/references/dani_dj_crop.png"
+        ],
+        "seed": 5467
+      },
+      "video_prompt": "Anime style, soft cel shading. He takes a slow breath through his nose, his lips pressed together in a calm closed-mouth smile, the door opens on warm light and he steps inside with his boots on. His lips stay sealed the whole time: he does not speak, sing or open his mouth. The camera does not move. The shot ends with him stepping into the warm light. His hands stay empty; the boots stay on his feet.",
+      "seed": 5467,
+      "params": {
+        "width": 1024,
+        "height": 576
+      },
+      "transition": "cut",
+      "crowd": false,
+      "continuity": "none"
+    },
+    {
+      "id": "t04",
+      "start": 196.5,
+      "end": 203.5,
+      "section": "tail",
+      "lyric": "(music box)",
+      "purpose": "Minemi leaves the letter at the window",
+      "location": "minemi_window",
+      "shot": "medium three-quarter",
+      "camera": "locked",
+      "description": "Minemi",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Night, the same snowy window as image 3. Medium shot from the waist up of Minemi (the girl from the reference images: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs) standing at the window, placing a sealed envelope with a red wax seal on the windowsill, then looking out at the falling snow with a peaceful tender smile, mouth closed. Light: cool blue moonlight as key, one warm gold accent from the fairy lights. Normal anime proportions. Her eyes are OPEN with rose-red eyes clearly visible. Normal anime teen proportions, head NOT oversized. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "input/character/three-quarter.png",
+          "input/character/neutral-close-up.png"
+        ],
+        "seed": 5459
+      },
+      "video_prompt": "Anime style, soft cel shading. She sets the envelope on the sill, looks out at the snow and smiles peacefully, lips closed. Lips stay closed the whole time: nobody speaks or sings. One small gesture only, everything else stays still. The camera does not move. The shot ends on a held image.",
+      "seed": 5459,
+      "params": {
+        "width": 1024,
+        "height": 576
+      },
+      "transition": "cut"
+    },
+    {
+      "id": "t05",
+      "start": 203.5,
+      "end": 212.0,
+      "section": "tail",
+      "lyric": "(two final notes)",
+      "purpose": "closing: the window from outside",
+      "location": "minemi_building",
+      "shot": "wide pull-back",
+      "camera": "slow pull-back",
+      "description": "(Minemi silhouette)",
+      "method": "i2v",
+      "engine": "h3",
+      "profile": "production",
+      "keyframe": {
+        "prompt": "Cinematic 16:9 night exterior of the same snowy apartment building as image 1 (keep its architecture, street lights and balcony), one step warmer than the opening: the upper-floor window glows warm gold with the silhouette of a girl with wavy short hair standing at the window and fairy lights, golden sparkles rising from it into a starry sky, a shooting star above; the snow falls softly. Wide shot, no readable faces. Light: cool blue night as key with one warm golden window accent. 2D hand-drawn anime film look, flat cel shading, clean even line art, matte painted background. Anime style, soft cel shading, clean line art, consistent character design.",
+        "refs": [
+          "keyframes/a01/a01_keyframe_production.png"
+        ],
+        "seed": 5469
+      },
+      "video_prompt": "Anime style, soft cel shading. Snow falls gently; golden sparkles rise slowly from the warm lit window into the starry sky; the window light flickers very slightly. Slow pull-back and slow rise. Ends wide with the building small under the stars.",
+      "seed": 5469,
+      "params": {
+        "width": 1024,
+        "height": 576
+      },
+      "transition": "cut"
+    }
+  ]
+}

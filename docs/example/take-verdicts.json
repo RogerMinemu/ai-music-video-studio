@@ -1,0 +1,816 @@
+{
+  "a07": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "forced-perspective legs, blue hair flash; replaced by boots insert",
+        "ts": "2026-12-06T12:47:08"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "boots-only insert v2, clean",
+        "ts": "2026-12-06T12:51:52"
+      }
+    ]
+  },
+  "a10": {
+    "take": null,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "duplicated Hugo (two identical boys)",
+        "ts": "2026-12-06T13:30:54"
+      }
+    ]
+  },
+  "a09": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "Hugo mouth moves during female line",
+        "ts": "2026-12-06T13:30:54"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "Hugo mouth still opens during female line (take 2)",
+        "ts": "2026-12-06T14:29:52"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "take 3: mouths closed",
+        "ts": "2026-12-06T14:40:33"
+      }
+    ]
+  },
+  "c01": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "desk+phone instead of window/star; repeats a06 pose",
+        "ts": "2026-12-06T13:31:27"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 snow: 8 fps mouth crops vs vocal stem OK (moves on voice, rests in silence); both hair clips, red eyes, two hands, normal head",
+        "ts": "2026-12-08T00:07:52"
+      }
+    ]
+  },
+  "c06": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "desk+phone instead of window/star; repeats a06 pose",
+        "ts": "2026-12-06T13:31:28"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 snow: 8 fps mouth crops vs vocal stem OK (moves on voice, rests in silence); both hair clips, red eyes, two hands, normal head",
+        "ts": "2026-12-08T00:07:53"
+      }
+    ]
+  },
+  "a03": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "a03 v2: phantom hair at frame edge, near-duplicate of a02 (camera did not move)",
+        "ts": "2026-12-06T13:53:22"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "extra hand / too many fingers (user review)",
+        "ts": "2026-12-06T19:26:38"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "1080p frame: one hand, one pen",
+        "ts": "2026-12-06T19:58:52"
+      }
+    ]
+  },
+  "b02": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "phantom phone/hand in foreground (style 'foreground layer' invented it)",
+        "ts": "2026-12-06T15:00:23"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "take2: phone-in-hand still in foreground, propagated by chain",
+        "ts": "2026-12-06T15:15:19"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "take 3: no phantom phone, party light",
+        "ts": "2026-12-06T15:26:11"
+      }
+    ]
+  },
+  "b03": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "phantom phone/hand in foreground (style 'foreground layer' invented it)",
+        "ts": "2026-12-06T15:00:24"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "take2: phone-in-hand still in foreground, propagated by chain",
+        "ts": "2026-12-06T15:15:20"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "take 3: no phantom phone, party light",
+        "ts": "2026-12-06T15:26:12"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "user decision: fix list (beam/handshake/lips/heart/o01)",
+        "ts": "2026-12-06T19:25:02"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "user-fix batch 1 verified on sheet",
+        "ts": "2026-12-06T19:47:57"
+      }
+    ]
+  },
+  "b04": {
+    "take": 2,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "phantom phone/hand in foreground (style 'foreground layer' invented it)",
+        "ts": "2026-12-06T15:00:24"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "take2: phone-in-hand still in foreground, propagated by chain",
+        "ts": "2026-12-06T15:15:20"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "take 3: no phantom phone, party light",
+        "ts": "2026-12-06T15:26:12"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "mole morphs into ink drop and migrates to jaw",
+        "ts": "2026-12-06T16:18:01"
+      },
+      {
+        "take": 2,
+        "verdict": "approved",
+        "reason": "t2: mole stays a small fixed dot, mouth closed; t1 opens mouth",
+        "ts": "2026-12-06T16:24:41"
+      }
+    ]
+  },
+  "d01": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "d01 started mid-dance (DANCE ref copied both boys); redo as Hugo alone; d02 re-chained",
+        "ts": "2026-12-06T15:58:11"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "Hugo alone, DJ distant",
+        "ts": "2026-12-06T16:20:53"
+      }
+    ]
+  },
+  "d02": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "d01 started mid-dance (DANCE ref copied both boys); redo as Hugo alone; d02 re-chained",
+        "ts": "2026-12-06T15:58:12"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "re-chained after d01 redo",
+        "ts": "2026-12-06T16:20:54"
+      }
+    ]
+  },
+  "d03": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "climax hold: hand taken/released/retaken reads as glitch; redo with 2 takes",
+        "ts": "2026-12-06T15:58:44"
+      },
+      {
+        "take": 2,
+        "verdict": "approved",
+        "reason": "t2: hand offered, placed ONCE, held still, shared smile; t1 zoomed in",
+        "ts": "2026-12-06T16:20:53"
+      },
+      {
+        "take": 2,
+        "verdict": "rejected",
+        "reason": "reads as business handshake, not an invitation to dance",
+        "ts": "2026-12-06T16:21:28"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "t1 (v3): palm-over-palm dance hold, stable, no zoom; t2 zooms into hands",
+        "ts": "2026-12-06T16:33:00"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "mole pass: Qwen-edited kf v4, mole beside mouth stable on 1080p crops, lips closed, 2 hands (t2 rejected: mouths open)",
+        "ts": "2026-12-07T19:22:53"
+      },
+      {
+        "take": 2,
+        "verdict": "rejected",
+        "reason": "mole pass: Dani then Hugo open their mouths",
+        "ts": "2026-12-07T19:22:54"
+      }
+    ]
+  },
+  "o04": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "hand drops away: contradicts 'Ninguno se soltó'",
+        "ts": "2026-12-06T16:48:55"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "hands stay interlaced and joined the whole shot",
+        "ts": "2026-12-06T18:52:28"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "extra hand / too many fingers (user review)",
+        "ts": "2026-12-06T19:26:38"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "1080p frame: two hands, thumb+4 fingers each; reads as a gentle clasp",
+        "ts": "2026-12-06T19:58:53"
+      }
+    ]
+  },
+  "c02": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "user decision: fix list (beam/handshake/lips/heart/o01)",
+        "ts": "2026-12-06T19:25:01"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "user-fix batch 1 verified on sheet",
+        "ts": "2026-12-06T19:47:56"
+      }
+    ]
+  },
+  "d05": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "user decision: fix list (beam/handshake/lips/heart/o01)",
+        "ts": "2026-12-06T19:25:02"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "3 hands in first frames + handshake grip again",
+        "ts": "2026-12-06T19:47:55"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "1080p: one hand, thumb+4 fingers, beckoning",
+        "ts": "2026-12-06T20:06:03"
+      }
+    ]
+  },
+  "t03": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "user decision: fix list (beam/handshake/lips/heart/o01)",
+        "ts": "2026-12-06T19:25:03"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "Dani mouth opens (take 2)",
+        "ts": "2026-12-06T19:47:55"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "carries a second pair of boots while wearing boots (chained from v06 frame)",
+        "ts": "2026-12-06T20:06:04"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "1080p: two empty hands, boots on feet, mouth closed",
+        "ts": "2026-12-06T20:13:08"
+      }
+    ]
+  },
+  "t02": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "user decision: fix list (beam/handshake/lips/heart/o01)",
+        "ts": "2026-12-06T19:25:03"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "user-fix batch 1 verified on sheet",
+        "ts": "2026-12-06T19:47:56"
+      }
+    ]
+  },
+  "o01": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "user decision: fix list (beam/handshake/lips/heart/o01)",
+        "ts": "2026-12-06T19:25:04"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "user-fix batch 1 verified on sheet",
+        "ts": "2026-12-06T19:47:58"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "lips move on the male line",
+        "ts": "2026-12-08T01:09:27"
+      },
+      {
+        "take": 2,
+        "verdict": "approved",
+        "reason": "v4 retake: lips closed on the male line, sways, dreamy eyes",
+        "ts": "2026-12-08T01:27:01"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v6: dances with lips closed, clean hands, stable set (t2 invents a stone wall)",
+        "ts": "2026-12-08T03:17:31"
+      }
+    ]
+  },
+  "b05": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "extra hand / too many fingers (user review)",
+        "ts": "2026-12-06T19:26:37"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "1080p frame: 3 gloved hands (two on phone + one at lips)",
+        "ts": "2026-12-06T19:58:52"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "1080p: exactly two hands (phone + one on desk); late frames turn the screen to camera (minor)",
+        "ts": "2026-12-06T20:09:18"
+      }
+    ]
+  },
+  "d06": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "mole pass: kf v3 (mole + dark eyes, two Qwen passes); mole stable, Dani dark eyes, Hugo green, lips only slightly parted 0.6-1.3 s",
+        "ts": "2026-12-07T19:22:54"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4: brown iris with highlight, lips closed all shot, crowd fully blurred, mole drift 1.5 px vs face at 24 fps, 100% present (no pin needed)",
+        "ts": "2026-12-07T23:47:15"
+      }
+    ]
+  },
+  "a08": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "Qwen mole too big, at the jaw/ear; mouth opens at 2 s -> repainted kf",
+        "ts": "2026-12-07T19:22:55"
+      },
+      {
+        "take": 2,
+        "verdict": "rejected",
+        "reason": "Qwen mole too big, far from the mouth -> repainted kf",
+        "ts": "2026-12-07T19:22:56"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "painted mole kf: mole beside the lip corner, stable, closed-mouth smile on 1080p crops, eye dot erased",
+        "ts": "2026-12-07T19:46:11"
+      }
+    ]
+  },
+  "a11": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "mouth opens wide from 1 s; mole too big mid-cheek -> repainted kf",
+        "ts": "2026-12-07T19:22:56"
+      },
+      {
+        "take": 2,
+        "verdict": "rejected",
+        "reason": "Qwen mole too big mid-cheek -> repainted kf",
+        "ts": "2026-12-07T19:22:57"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "painted kf ok, but laughs open-mouthed from 1 s -> calmer prompt",
+        "ts": "2026-12-07T19:46:13"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "painted kf + calm prompt: closed-mouth smile all shot, mole beside lip corner, stable (t2 also ok; mole drifts slightly to the cheek)",
+        "ts": "2026-12-07T19:53:21"
+      }
+    ]
+  },
+  "c03": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "Qwen mole big mid-cheek (borderline) -> repainted kf",
+        "ts": "2026-12-07T19:22:57"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "painted mole kf: mole beside the smile corner, stable, closed smile, one gloved hand",
+        "ts": "2026-12-07T19:46:12"
+      }
+    ]
+  },
+  "c05": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "Qwen mole on jaw near ear, drifts -> repainted kf",
+        "ts": "2026-12-07T19:22:58"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "painted mole kf: mole beside the mouth corner, stable, lips closed, 2 hands",
+        "ts": "2026-12-07T19:46:12"
+      }
+    ]
+  },
+  "a04": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 lip-sync fix: singing prompt, no stillness suffix; 8 fps mouth crops: open on 'Bueno' (0-0.36), closed in the pause, open on 'para mí no' (1.58-2.20)",
+        "ts": "2026-12-07T21:00:57"
+      }
+    ]
+  },
+  "a06": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 lip-sync fix: mouth closed while reading (0-1.9 s), sings the whole line 2.0-4.24 with natural closures (8 fps crops)",
+        "ts": "2026-12-07T21:07:37"
+      }
+    ]
+  },
+  "o02": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4: both wince with gritted teeth and wide eyes, glance down, then smile at each other; mole rode the face, resized in post (--follow)",
+        "ts": "2026-12-07T23:47:16"
+      }
+    ]
+  },
+  "t01a": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4: two correct hands, pen steady, lips closed, small smile",
+        "ts": "2026-12-07T23:47:16"
+      }
+    ]
+  },
+  "t01b": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4: one hand, five fingers, signs then folds the sheet, pen stays between the fingers",
+        "ts": "2026-12-07T23:47:17"
+      }
+    ]
+  },
+  "o03": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "voice runs 0-1.9 s on the stem, mouth closes at 0.75 s",
+        "ts": "2026-12-07T23:47:18"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "v4 retake: mouth held open, closed on 'perdon', talks in the silence after 2.9 s",
+        "ts": "2026-12-08T00:17:56"
+      },
+      {
+        "take": 2,
+        "verdict": "rejected",
+        "reason": "v4 retake: mouth starts 1.2 s late and talks over the silence",
+        "ts": "2026-12-08T00:17:57"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 retake (speaking prompt): mouth moves across the line, two hands; small open mouth held on the last word",
+        "ts": "2026-12-08T01:27:01"
+      }
+    ]
+  },
+  "c07": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 snow: 8 fps mouth crops vs vocal stem OK (moves on voice, rests in silence); both hair clips, red eyes, two hands, normal head",
+        "ts": "2026-12-08T00:07:53"
+      }
+    ]
+  },
+  "b01": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 snow: reads the phone (back to camera), no talking on the male line, two hands, both clips",
+        "ts": "2026-12-08T00:30:26"
+      }
+    ]
+  },
+  "v07a": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 snow: 8 fps mouth crops vs vocal stem OK, rests in silence; both clips, red eyes, hands OK",
+        "ts": "2026-12-08T01:09:23"
+      }
+    ]
+  },
+  "v09a": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 snow: 8 fps mouth crops vs vocal stem OK, rests in silence; both clips, red eyes, hands OK",
+        "ts": "2026-12-08T01:09:23"
+      }
+    ]
+  },
+  "v09b": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 snow: 8 fps mouth crops vs vocal stem OK, rests in silence; both clips, red eyes, hands OK",
+        "ts": "2026-12-08T01:09:24"
+      }
+    ]
+  },
+  "v10": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 snow: 8 fps mouth crops vs vocal stem OK, rests in silence; both clips, red eyes, hands OK",
+        "ts": "2026-12-08T01:09:25"
+      },
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "spin lifts the skirt and shows her back while the voice sings",
+        "ts": "2026-12-08T02:13:21"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v5 retake waist-up: lips rest in silence, sings the line, holds the note to the end; clean gloves",
+        "ts": "2026-12-08T02:24:45"
+      }
+    ]
+  },
+  "v07b": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 snow: closed smile, catches the snowflake, no voice in the stem here",
+        "ts": "2026-12-08T01:09:25"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v5: follows the line borrowed from chorus 1, closes after the voice",
+        "ts": "2026-12-08T02:13:20"
+      }
+    ]
+  },
+  "d07": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "rejected",
+        "reason": "mouth closed on the second 'pa mi' (voice 3.12-3.5 s)",
+        "ts": "2026-12-08T01:09:26"
+      },
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v4 retake: mouth moves on every phrase incl. the second 'pa mi'; eyes open, both clips, two hands",
+        "ts": "2026-12-08T01:27:00"
+      }
+    ]
+  },
+  "c04": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v5: sings the whole line in the forest, both clips, two hands",
+        "ts": "2026-12-08T02:13:19"
+      }
+    ]
+  },
+  "c07a": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v5: mouth held open on the whole held note",
+        "ts": "2026-12-08T02:13:19"
+      }
+    ]
+  },
+  "c07b": {
+    "take": 2,
+    "history": [
+      {
+        "take": 2,
+        "verdict": "approved",
+        "reason": "v5: lying in the snow, mouth held open, hair fanned out",
+        "ts": "2026-12-08T02:13:20"
+      }
+    ]
+  },
+  "v07c": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v5: mouth follows the line, stays open on the last words",
+        "ts": "2026-12-08T02:13:21"
+      }
+    ]
+  },
+  "d07a": {
+    "take": 2,
+    "history": [
+      {
+        "take": 2,
+        "verdict": "approved",
+        "reason": "v6: whispers the line in sync, closes into a smile before 'pa mi'",
+        "ts": "2026-12-08T03:17:30"
+      }
+    ]
+  },
+  "d07b": {
+    "take": 1,
+    "history": [
+      {
+        "take": 1,
+        "verdict": "approved",
+        "reason": "v6: lips closed on Hugo's 'pa mi', steady candle, two hands",
+        "ts": "2026-12-08T03:17:31"
+      }
+    ]
+  }
+}

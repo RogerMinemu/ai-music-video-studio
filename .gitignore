@@ -1,0 +1,37 @@
+# Heavy / machine-local artifacts — never commit
+/models/
+/backends/
+/envs/
+/.cache/
+/logs/
+*.safetensors
+*.gguf
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Benchmark media (keep the reports)
+benchmarks/runs/**/media/
+
+# Project media (keep manifests, storyboards, prompts, analysis json)
+projects/*/input/song/
+!projects/una-peticion-especial/input/song/
+projects/*/audio/
+projects/*/keyframes/
+projects/*/previews/
+projects/*/renders/
+projects/*/editing/media/
+projects/*/output/
+projects/*/.state/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+uv.lock.bak
+*.token
+*token*.md
+.env
+GALLERY.html

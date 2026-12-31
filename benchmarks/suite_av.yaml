@@ -1,0 +1,94 @@
+# The two audio inputs are not versioned: cut an 8 s vocal stem and mix from your own song into runs/av-inputs/.
+# Audio-driven + animation benchmark suite (lip-sync, image+audio->video, motion transfer).
+# Inputs: singing keyframe from the core suite + an 8 s vocal stem cut from "Me dibujaste" (chorus 2, 88.2-96.2 s).
+# Run: studio benchmark run benchmarks/suite_av.yaml --run-dir benchmarks/runs/av-20261206
+defaults:
+  seed: 42
+
+inputs:
+  kf_sing: runs/core-20261206/media/kf_stage_prod.png
+  kf_rooftop: runs/smoke/kf_rooftop.png
+  front: ../projects/una-peticion-especial/input/character/front-neutral.png
+  vocal8: runs/av-inputs/vocal_chorus2_8s.wav
+  mix8: runs/av-inputs/mix_chorus2_8s.wav
+
+cases:
+  # ------------------------------------------------------------------ singing lip-sync
+  - id: lip_infinitetalk_480p_8s
+    flow: infinitetalk
+    profile: [lipsync, production]
+    tags: [lipsync]
+    params: &sing
+      image: "@kf_sing"
+      audio: "@vocal8"
+      prompt: !!str "Anime style. The pink-haired girl sings with emotion into the vintage microphone under a warm spotlight, natural head motion, natural blinking, soft cel shading."
+  - id: lip_infinitetalk_480p_8s_sage
+    flow: infinitetalk
+    profile: [lipsync, production]
+    tags: [lipsync, sage]
+    params: {<<: *sing, sage: auto}
+  - id: lip_ltx23_ia2v_8s
+    flow: ltx23
+    tags: [lipsync, ltx]
+    params:
+      image: "@kf_sing"
+      audio: "@vocal8"
+      seconds: 8
+      prompt: !!str "Anime style, soft cel shading. The pink-haired girl sings the lyrics with emotion into a vintage microphone under a warm spotlight, lips synced to the vocals, subtle head and shoulder motion, haze drifting. Static camera."
+  - id: up_lip_seedvr2_3b
+    flow: seedvr2_upscale
+    tags: [lipsync, upscale]
+    params: {video: "@case:lip_infinitetalk_480p_8s", model: "3b", width: 1920, height: 1080}
+
+  # ------------------------------------------------------------------ LTX-2.3 as a general I2V alternative
+  - id: ltx23_i2v_5s
+    flow: ltx23
+    tags: [i2v, ltx]
+    params:
+      image: "@kf_rooftop"
+      seconds: 5
+      prompt: !!str "Anime style, soft cel shading. The pink-haired girl stands on the rooftop at dusk; the wind lifts her wavy hair, she slowly raises her gaze to the camera with growing determination. Slow cinematic dolly-in."
+  - id: ltx23_ia2v_music_5s
+    flow: ltx23
+    tags: [ltx, music]
+    params:
+      image: "@kf_rooftop"
+      audio: "@mix8"
+      seconds: 5
+      prompt: !!str "Anime style, soft cel shading. The pink-haired girl sways gently to the music on the rooftop at dusk, hair moving in the wind, slow dolly-in."
+
+  # ------------------------------------------------------------------ motion transfer (character animation)
+  - id: kf_dancer
+    flow: qwen_edit
+    profile: [image.keyframe, production]
+    tags: [animate]
+    params:
+      prompt: !!str "Full body shot of a young man in a plain grey hoodie and black trousers standing in an empty white dance studio, facing the camera, arms relaxed, whole body visible from head to shoes, even lighting, 16:9."
+  - id: drive_dance
+    flow: wan22_i2v
+    profile: [video.i2v, production]
+    tags: [animate]
+    params:
+      image: "@case:kf_dancer"
+      sage: auto
+      prompt: !!str "The young man performs an energetic hip-hop dance: steps side to side, spins once, raises his arms; his whole body stays in frame. Static camera."
+  - id: anim_minemi_480p_padfix
+    flow: wan_animate2
+    tags: [animate, character, fix]
+    # v1 (anim_minemi_480p) center-CROPPED the 432x1024 portrait reference to 16:9 -> only the waist survived.
+    params:
+      image: "@front"
+      video: "@case:drive_dance"
+      width: 832
+      height: 480
+      ref_fit: pad
+      prompt: !!str "Character description: an anime girl with pink wavy shoulder-length hair, rose-red eyes, black hair clips, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves, thigh-high stockings, black heels; soft cel shading, 2D anime style. Background description: an empty white dance studio."
+  - id: anim_minemi_480p
+    flow: wan_animate2
+    tags: [animate, character]
+    params:
+      image: "@front"
+      video: "@case:drive_dance"
+      width: 832
+      height: 480
+      prompt: !!str "Character description: an anime girl with pink wavy shoulder-length hair, rose-red eyes, black hair clips, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves, thigh-high stockings, black heels; soft cel shading, 2D anime style. Background description: an empty white dance studio."

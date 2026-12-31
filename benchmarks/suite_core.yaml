@@ -1,0 +1,140 @@
+# Core benchmark suite — reproducible (fixed seeds, fixed prompts, fixed inputs).
+# Character: Minemi (assets/minemi). Run: studio benchmark run benchmarks/suite_core.yaml
+defaults:
+  seed: 42
+
+inputs:
+  front: ../projects/una-peticion-especial/input/character/front-neutral.png
+  face: ../projects/una-peticion-especial/input/character/neutral-close-up.png
+  back: ../projects/una-peticion-especial/input/character/back.png
+  three_q: ../projects/una-peticion-especial/input/character/three-quarter.png
+  kf_rooftop: runs/smoke/kf_rooftop.png     # Qwen PRODUCTION keyframe from the smoke test (seed 42)
+
+x-identity: &id "pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim and puffy sleeves, black gloves with gold cuffs"
+
+cases:
+  # ------------------------------------------------------------------ keyframes (image)
+  - id: kf_stage_prod
+    flow: qwen_edit
+    profile: [image.keyframe, production]
+    tags: [image, keyframe]
+    params:
+      images: ["@front", "@face"]
+      prompt: !!str "Cinematic 16:9 close-up of the girl from image 1 and image 2 (same character: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim). She sings into a vintage microphone on a dark stage, a single warm spotlight from above, soft haze, eyes half-closed with emotion, mouth slightly open. Anime style, soft cel shading, clean line art, consistent character design."
+  - id: kf_stage_cine
+    flow: qwen_edit
+    profile: [image.keyframe, cinematic]
+    tags: [image, keyframe, cinematic]
+    params:
+      images: ["@front", "@face"]
+      prompt: !!str "Cinematic 16:9 close-up of the girl from image 1 and image 2 (same character: pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X' on her right side, black choker with a gold M, black gothic dress with gold trim). She sings into a vintage microphone on a dark stage, a single warm spotlight from above, soft haze, eyes half-closed with emotion, mouth slightly open. Anime style, soft cel shading, clean line art, consistent character design."
+  - id: kf_rooftop_end
+    flow: qwen_edit
+    profile: [image.keyframe, production]
+    tags: [image, keyframe, multiref]
+    params:
+      images: ["@kf_rooftop", "@back"]
+      prompt: !!str "Same rooftop scene, same lighting and city as image 1. The same girl now stands with her back to the camera (back view as in image 2: black bow on the back of the dress, pink wavy hair), looking out over the city lights. Wide shot. Anime style, soft cel shading, consistent character design."
+
+  # ------------------------------------------------------------------ image-to-video (Wan 2.2 A14B)
+  - id: i2v_480p_5s_draft
+    flow: wan22_i2v
+    profile: [video.i2v, draft]
+    tags: [i2v, 480p, draft]
+    params: &rooftop
+      image: "@kf_rooftop"
+      sage: disabled     # baseline; *_sage cases override with sage: auto
+      prompt: !!str "Anime style. The pink-haired girl stands on the rooftop at dusk; the wind lifts her wavy hair, she slowly raises her gaze to the camera with growing determination. Slow cinematic dolly-in toward her face. Soft cel shading, consistent character design."
+  - id: i2v_720p_5s_prod
+    flow: wan22_i2v
+    profile: [video.i2v, production]
+    tags: [i2v, 720p, production]
+    params: *rooftop
+  - id: i2v_720p_5s_prod_sage
+    flow: wan22_i2v
+    profile: [video.i2v, production]
+    tags: [i2v, 720p, production, sage]
+    params: {<<: *rooftop, sage: auto}
+  - id: i2v_720p_10s_prod_sage
+    skip: "MEASURED then aborted: 161 frames @1280x720 in one pass is memory-bound on 16 GB — high-noise step 1 = 396 s, 2 steps = 4008 s (vs 24.5 s/step @81 frames). Projected > 2 h per clip. 10 s shots = 2x5 s cuts or `video extend`."
+    flow: wan22_i2v
+    profile: [video.i2v, production]
+    tags: [i2v, 720p, 10s, sage]
+    params: {<<: *rooftop, frames: 161, sage: auto}
+  - id: i2v_720p_7s_prod_sage
+    skip: "MEASURED then aborted: 113 frames @1280x720 — high-noise stage 4m17s (vs ~55 s @81), then the low-noise expert stalled > 20 min in 'Model Initializing' (99% util @107 W = memory thrash). Unreliable on 16 GB -> cap stays 81 frames."
+    flow: wan22_i2v
+    profile: [video.i2v, production]
+    tags: [i2v, 720p, 7s, sage]
+    params: {<<: *rooftop, frames: 113, sage: auto}
+  - id: i2v_720p_5s_cine_sage
+    flow: wan22_i2v
+    profile: [video.i2v, cinematic]
+    tags: [i2v, 720p, cinematic, sage]
+    params: {<<: *rooftop, sage: auto}
+  - id: i2v_720p_5s_cine_sage_easycache
+    flow: wan22_i2v
+    profile: [video.i2v, cinematic]
+    tags: [i2v, 720p, cinematic, sage, easycache]
+    params: {<<: *rooftop, sage: auto, easycache: 0.2}
+  - id: i2v_1080p_5s_prod_sage
+    flow: wan22_i2v
+    profile: [video.i2v, production]
+    tags: [i2v, 1080p, sage]
+    # 33 frames (2 s): token count ~= 720p@81. 1080p@81 would be 2.3x the tokens of 720p@81 (thrash, see 7s/10s).
+    params: {<<: *rooftop, width: 1920, height: 1088, frames: 33, sage: auto}
+  - id: i2v_720p_orbit_prod_sage
+    flow: wan22_i2v
+    profile: [video.i2v, production]
+    tags: [i2v, camera, sage]
+    params:
+      image: "@kf_rooftop"
+      sage: auto
+      prompt: !!str "Anime style. Smooth cinematic orbit shot: the camera circles slowly around the pink-haired girl standing on the rooftop at dusk, revealing the glowing city behind her; her hair and dress flutter in the wind. Soft cel shading, consistent character design."
+  - id: i2v_720p_dynamic_prod_sage
+    flow: wan22_i2v
+    profile: [video.i2v, production]
+    tags: [i2v, dynamic, body, sage]
+    params:
+      image: "@kf_rooftop"
+      sage: auto
+      prompt: !!str "Anime style. The pink-haired girl spins around joyfully and dances energetically on the rooftop, arms open, skirt twirling, hair flying; handheld tracking camera follows her. Soft cel shading, consistent character design."
+  - id: flf2v_720p_5s_prod_sage
+    flow: wan22_i2v
+    profile: [video.flf2v, production]
+    tags: [flf2v, 720p, sage]
+    params:
+      image: "@kf_rooftop"
+      end_image: "@case:kf_rooftop_end"
+      sage: auto
+      prompt: !!str "Anime style. The pink-haired girl slowly turns around to face the city lights as the camera pulls back into a wide shot. Soft cel shading, consistent character design."
+  - id: i2v_stage_cine_sage
+    flow: wan22_i2v
+    profile: [video.i2v, cinematic]
+    tags: [i2v, face, cinematic, sage]
+    params:
+      image: "@case:kf_stage_prod"
+      sage: auto
+      prompt: !!str "Anime style. Emotional close-up: the pink-haired girl sings softly into the vintage microphone under a warm spotlight, subtle head movement, eyes opening slowly, haze drifting. Static camera with a very slow push-in. Soft cel shading, consistent character design."
+
+  # ------------------------------------------------------------------ post: upscale + interpolation
+  - id: up_seedvr2_3b_720to1080
+    flow: seedvr2_upscale
+    tags: [upscale, 1080p]
+    params: {video: "@case:i2v_720p_5s_prod_sage", model: "3b", width: 1920, height: 1080}
+  - id: up_seedvr2_7b_720to1080
+    flow: seedvr2_upscale
+    tags: [upscale, 1080p, cinematic]
+    params: {video: "@case:i2v_720p_5s_prod_sage", model: "7b", width: 1920, height: 1080}
+  - id: up_seedvr2_3b_1080to4k
+    flow: seedvr2_upscale
+    tags: [upscale, 4k]
+    params: {video: "@case:up_seedvr2_3b_720to1080", model: "3b", width: 3840, height: 2160}
+  - id: interp_rife_x2
+    flow: interpolate
+    tags: [interpolate]
+    params: {video: "@case:i2v_720p_5s_prod_sage", model: rife, multiplier: 2, source_fps: 16}
+  - id: interp_film_x2
+    flow: interpolate
+    tags: [interpolate]
+    params: {video: "@case:i2v_720p_5s_prod_sage", model: film, multiplier: 2, source_fps: 16}

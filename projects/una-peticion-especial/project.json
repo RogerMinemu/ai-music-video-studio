@@ -1,0 +1,37 @@
+{
+  "schema": "studio.project/v1",
+  "slug": "una-peticion-especial",
+  "title": "Una petición especial (A Special Request)",
+  "created": "2026-12-06T03:55:02",
+  "song": "input/song/una-peticion-especial.mp3",
+  "lyrics": "input/lyrics/lyrics-v3.txt",
+  "character_refs": [
+    "input/character/back.png",
+    "input/character/crying.png",
+    "input/character/determined.png",
+    "input/character/front-neutral.png",
+    "input/character/happy.png",
+    "input/character/minemi-2026-character-reference.png",
+    "input/character/neutral-close-up.png",
+    "input/character/peaceful.png",
+    "input/character/sad.png",
+    "input/character/side-profile.png",
+    "input/character/surprised.png",
+    "input/character/three-quarter.png"
+  ],
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "language": "es",
+  "characters": {
+    "minemi": {
+      "voice": "female"
+    },
+    "hugo": {
+      "voice": "male"
+    },
+    "dani": {
+      "voice": "male"
+    }
+  }
+}

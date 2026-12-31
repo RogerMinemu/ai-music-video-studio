@@ -1,0 +1,30 @@
+# Inference profiles per task. Values are flow params (see `studio flows show <flow>`).
+# Initial values = official ComfyUI v0.47 templates; tuned with measured data in benchmarks/REPORT.md.
+#   draft       -> composition / motion previews, fastest
+#   production  -> default for the bulk of a 4-minute video (dozens of shots)
+#   cinematic   -> hero shots, close-ups, climaxes (then SeedVR2 7B upscale)
+
+video.i2v:
+  draft:      {width: 832,  height: 480, frames: 81, fps: 16, lightning: true,  steps: 4,  split: 2,  cfg: 1.0, shift: 5.0, sage: auto}
+  production: {width: 1280, height: 720, frames: 81, fps: 16, lightning: true,  steps: 4,  split: 2,  cfg: 1.0, shift: 5.0, sage: auto}
+  cinematic:  {width: 1280, height: 720, frames: 81, fps: 16, lightning: false, steps: 20, split: 10, cfg: 3.5, shift: 5.0, sage: auto}
+
+video.flf2v:
+  draft:      {width: 832,  height: 480, frames: 81, fps: 16, lightning: true,  steps: 4,  split: 2,  cfg: 1.0, shift: 5.0, sage: auto}
+  production: {width: 1280, height: 720, frames: 81, fps: 16, lightning: true,  steps: 4,  split: 2,  cfg: 1.0, shift: 5.0, sage: auto}
+  cinematic:  {width: 1280, height: 720, frames: 81, fps: 16, lightning: false, steps: 20, split: 10, cfg: 4.0, shift: 8.0, sage: auto}
+
+image.keyframe:
+  draft:      {width: 1248, height: 704, lightning: true,  steps: 4,  cfg: 1.0}
+  production: {width: 1664, height: 928, lightning: true,  steps: 4,  cfg: 1.0}
+  cinematic:  {width: 1664, height: 928, lightning: false, steps: 40, cfg: 4.0}
+
+lipsync:
+  draft:      {width: 640, height: 368, steps: 4, sage: auto}
+  production: {width: 832, height: 480, steps: 6, sage: auto}
+  cinematic:  {width: 832, height: 480, steps: 8, sage: auto}
+
+video.upscale:   # engine anime = per-frame Real-ESRGAN animevideov3 (2D default, D16); model = SeedVR2 size if engine seedvr2
+  draft:      {engine: anime, model: 3b, width: 1280, height: 720}
+  production: {engine: anime, model: 3b, width: 1920, height: 1080}
+  cinematic:  {engine: anime, model: 7b, width: 1920, height: 1080}

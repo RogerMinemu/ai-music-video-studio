@@ -1,0 +1,38 @@
+# MiniMax H3 — license-gated: read docs/LICENSING.md first.
+# Same keyframe / prompt / seed as the Wan 2.2 and LTX-2.3 cases for a fair comparison.
+# Run: studio benchmark run benchmarks/suite_h3.yaml --run-dir benchmarks/runs/h3-20261206
+defaults:
+  seed: 42
+
+inputs:
+  kf_rooftop: runs/smoke/kf_rooftop.png
+  front: ../projects/una-peticion-especial/input/character/front-neutral.png
+  face: ../projects/una-peticion-especial/input/character/neutral-close-up.png
+
+cases:
+  - id: h3_i2v_480p_5s_turbo
+    flow: h3_i2v
+    tags: [h3, i2v, 480p]
+    params: &rooftop
+      image: "@kf_rooftop"
+      width: 832
+      height: 480
+      seconds: 5
+      prompt: !!str "Anime style. The pink-haired girl stands on the rooftop at dusk; the wind lifts her wavy hair, she slowly raises her gaze to the camera with growing determination. Slow cinematic dolly-in toward her face. Soft cel shading, consistent character design."
+  - id: h3_i2v_768p_5s_turbo
+    flow: h3_i2v
+    tags: [h3, i2v, 768p]
+    params: {<<: *rooftop, width: 1344, height: 768}
+  - id: h3_i2v_768p_5s_full
+    flow: h3_i2v
+    tags: [h3, i2v, 768p, full]
+    params: {<<: *rooftop, width: 1344, height: 768, turbo: false}
+  - id: h3_r2v_768p_5s_turbo
+    flow: h3_r2v
+    tags: [h3, r2v, identity]
+    params:
+      refs: ["@front", "@face"]
+      width: 1344
+      height: 768
+      seconds: 5
+      prompt: !!str "<Picture 1> and <Picture 2> show the same anime girl (pink wavy shoulder-length hair, rose-red eyes, black hair clips shaped '=' and 'X', black choker with a gold M, black gothic dress with gold trim). Cinematic 16:9: she stands on a rooftop at dusk with glowing city lights behind her; the wind lifts her hair as she turns toward the camera and smiles softly. Slow dolly-in. Anime style, soft cel shading, keep her exact design."
